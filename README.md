@@ -1433,6 +1433,23 @@
 - [CVE-2026-137306: Grav Admin密码重置主机头投毒漏洞](https://github.com/googlesky/CVE-2026-137306)
 - [CVE-2026-137305: Grav Form上传至模板目录代码执行漏洞](https://github.com/googlesky/CVE-2026-137305)
 - [CVE-2026-137308: markdownify-mcp SSRF地址校验绕过漏洞](https://github.com/googlesky/CVE-2026-137308)
+- [CVE-2026-137309: Friendica的跨作者帖子编辑授权绕过漏洞](https://github.com/googlesky/CVE-2026-137309)
+- [CVE-2026-135690: CivetWeb的HPACK解码器堆越界读漏洞](https://github.com/heilig-682/CVE-2026-135690)
+- [CVE-2026-126747: Drupal的断点续传上传未授权访问漏洞](https://github.com/googlesky/CVE-2026-126747)
+- [CVE-2026-126746: Drupal的S3跨域上传未授权访问漏洞](https://github.com/googlesky/CVE-2026-126746)
+- [CVE-2026-6224: NocoBase的JS工作流沙箱逃逸命令执行漏洞](https://github.com/Yxuan18/nocobase-cve-2026-6224)
+- [CVE-2026-126725: Drupal的GraphQL私有实体未授权访问漏洞](https://github.com/googlesky/CVE-2026-126725)
+- [CVE-2026-133203: Revive Adserver的转化归属校验绕过漏洞](https://github.com/googlesky/CVE-2026-133203)
+- [CVE-2026-133205: Revive Adserver的报表范围越权信息泄露漏洞](https://github.com/googlesky/CVE-2026-133205)
+- [CVE-2026-133207: Revive Adserver的XLS报表公式注入漏洞](https://github.com/googlesky/CVE-2026-133207)
+- [CVE-2026-133206: Revive Adserver的VAST响应XML注入漏洞](https://github.com/googlesky/CVE-2026-133206)
+- [CVE-2026-133202: Revive Adserver的跨广告主跟踪器关联越权漏洞](https://github.com/googlesky/CVE-2026-133202)
+- [CVE-2026-133204: Revive Adserver的广告位链接跨机构信息泄露漏洞](https://github.com/googlesky/CVE-2026-133204)
+- [CVE-2026-133210: Revive Adserver的横幅关联SQL注入漏洞](https://github.com/googlesky/CVE-2026-133210)
+- [CVE-2026-133209: Revive Adserver的删除实体会话残留漏洞](https://github.com/googlesky/CVE-2026-133209)
+- [CVE-2026-136716: Drupal核心的安装器未授权站点接管漏洞](https://github.com/googlesky/CVE-2026-136716)
+- [CVE-2026-132165: Drupal核心的安装器重装远程命令执行漏洞](https://github.com/googlesky/CVE-2026-132165)
+- [CVE-2026-126731: Drupal双因素登录模块的认证绕过漏洞](https://github.com/googlesky/CVE-2026-126731)
    
    
 ## <span id="head5"> 提权辅助相关</span>
