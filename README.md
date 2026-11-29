@@ -333,6 +333,7 @@
 - [CVE-2026-16665: MCUboot的NDEBUG构建安全断言失效漏洞](https://github.com/googlesky/CVE-2026-16665)
 - [CVE-2026-135472: open62541的lookupRefType释放后使用漏洞](https://github.com/googlesky/CVE-2026-135472)
 - [CVE-2026-99233: HONOR手机tracefs合成事件的释放后使用漏洞](https://github.com/Aoki-Shinshi/CVE-2026-99233)
+- [CVE-2026-0087: Android应用链接通配符域名校验绕过漏洞](https://github.com/helloguy1234/CVE-2026-0087_PoC)
 
 ## <span id="head4">Web APP</span>
 
@@ -1222,7 +1223,7 @@
 - [CVE-2026-76418: Cisco ASA / FTD - SSL VPN 崩溃与拒绝服务漏洞公告](https://www.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-sslvpn-dos)
 - [CVE-2026-111357 / CVE-2026-118527: Ivanti Connect Secure - VPN 网关 Root 级在野利用利用链](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | [CVE-2026-111357-b: Ivanti Connect Secure路径遍历任意文件读取](https://github.com/cveForge/CVE-2026-111357)
 - [CVE-2026-86060 / CVE-2026-67276: MikroTik RouterOS - 路由器 SSH 认证绕过与特权提升](https://github.com/CVE-2026-mikrotik-poc)
-- [CVE-2026-111497: HTTP2Shell / Node2Shell - Brotli 解压缩堆越界写入远程 RCE PoC](https://github.com/sysdiglabs/cve-2026-111497-brotli-poc) | [CVE-2026-111497-b: Google Brotli / Node2Shell 堆缓冲区溢出利用复现靶场](https://github.com/dimasma0305/CVE-2026-111497-POC) | [CVE-2026-111497-c: Node.js Brotli 解码器越界写入漏洞](https://github.com/sam00/Node2Shell-CVE-2026-111497-POC) | [CVE-2026-111497-d: Node2Shell 组件远程代码执行漏洞](https://github.com/EQSTLab/CVE-2026-111497) | [CVE-2026-111497-e: Express body-parser Brotli解压远程代码执行漏洞](https://github.com/OhMyDitzzy/CVE-2026-111497) | [CVE-2026-111497-f: Node.js Brotli解码器的越界写漏洞](https://github.com/alequinterok/CVE-2026-111497) | [CVE-2026-111497-g: Node.js Brotli解码器越界写远程代码执行漏洞](https://github.com/proxy0x/CVE-2026-111497)
+- [CVE-2026-111497: HTTP2Shell / Node2Shell - Brotli 解压缩堆越界写入远程 RCE PoC](https://github.com/sysdiglabs/cve-2026-111497-brotli-poc) | [CVE-2026-111497-b: Google Brotli / Node2Shell 堆缓冲区溢出利用复现靶场](https://github.com/dimasma0305/CVE-2026-111497-POC) | [CVE-2026-111497-c: Node.js Brotli 解码器越界写入漏洞](https://github.com/sam00/Node2Shell-CVE-2026-111497-POC) | [CVE-2026-111497-d: Node2Shell 组件远程代码执行漏洞](https://github.com/EQSTLab/CVE-2026-111497) | [CVE-2026-111497-e: Express body-parser Brotli解压远程代码执行漏洞](https://github.com/OhMyDitzzy/CVE-2026-111497) | [CVE-2026-111497-f: Node.js Brotli解码器的越界写漏洞](https://github.com/alequinterok/CVE-2026-111497) | [CVE-2026-111497-g: Node.js Brotli解码器越界写远程代码执行漏洞](https://github.com/proxy0x/CVE-2026-111497) | [CVE-2026-111497-h: Brotli解码器越界读写内存损坏漏洞](https://github.com/Tenrion618/brscan)
 - [CVE-2026-72898: Metabase 未授权 SQL 注入管理员权限接管利用脚本](https://github.com/EQSTLab/CVE-2026-72898) | [CVE-2026-72898-b: Metabase 的 SQL 注入远程代码执行漏洞](https://github.com/Jenderal92/metapwn-mass)
 - [CVE-2026-78818: CyberPanel phpSelection参数注入root RCE](https://github.com/ammarkrblt/CVE-2026-78818-cyberpanel-phpselection-rce)
 - [CVE-2026-86596: s2Member模板注入武器化RCE](https://github.com/Aureels/CVE-2026-86596)
@@ -1286,7 +1287,7 @@
 - [CVE-2026-89324: Basel Post Types 的未授权认证绕过漏洞](https://github.com/im0xfay/CVE-2026-89324)
 - [CVE-2026-33050: GeoNode 矢量图层名命令注入漏洞](https://github.com/comradezephyr/CVE-2026-33050)
 - [CVE-2026-105016: msquic 流发送整数下溢远程代码执行漏洞](https://github.com/LHeiakim/CVE-2026-105016-RCE-PoC)
-- [CVE-2026-126187: Next.js use cache 反序列化远程代码执行漏洞](https://github.com/rudSarkar/GHSA-673q-mjm6-r5xr) | [CVE-2026-126187-b: Next.js use cache 反序列化远程代码执行漏洞](https://github.com/TahuCryptsi/poc-cve-2026-126187-rsc-usecache-rce)
+- [CVE-2026-126187: Next.js use cache 反序列化远程代码执行漏洞](https://github.com/rudSarkar/GHSA-673q-mjm6-r5xr) | [CVE-2026-126187-b: Next.js use cache 反序列化远程代码执行漏洞](https://github.com/TahuCryptsi/poc-cve-2026-126187-rsc-usecache-rce) | [CVE-2026-126187-c: React服务端组件未授权远程代码执行漏洞](https://github.com/termireum/CVE-2026-126187-poc)
 - [CVE-2026-117025: MagnusBilling 的用户余额越权访问漏洞](https://github.com/Lariinz/CVE-2026-117025)
 - [CVE-2026-126537: Ninja Forms 上传插件未授权文件删除与读取](https://github.com/im0xfay/CVE-2026-126537)
 - [CVE-2026-111190: ARForms 未授权文件上传远程代码执行漏洞](https://github.com/im0xfay/CVE-ARFORMS)
@@ -1378,7 +1379,7 @@
 - [CVE-2026-104883: Contao主题导入能力自授予远程代码执行漏洞](https://github.com/googlesky/CVE-2026-104883)
 - [CVE-2026-104882: Contao CSV导入越权写入内容记录漏洞](https://github.com/googlesky/CVE-2026-104882)
 - [CVE-2026-122244: Budibase绑定预览存储型跨权限XSS漏洞](https://github.com/googlesky/CVE-2026-122244)
-- [CVE-2026-129289: PHP-FPM FastCGI记录走私远程代码执行漏洞](https://github.com/tc4dy/CVE-2026-129289-PoC-Exploit)
+- [CVE-2026-129289: PHP-FPM FastCGI记录走私远程代码执行漏洞](https://github.com/tc4dy/CVE-2026-129289-PoC-Exploit) | [CVE-2026-129289-b: PHP-FPM未消费请求体HTTP请求走私漏洞](https://github.com/seguridadentrerios/CVE-2026-129289)
 - [CVE-2026-104885: OpenRemote跨realm会话断开授权绕过漏洞](https://github.com/googlesky/CVE-2026-104885)
 - [CVE-2026-104881: Contao新闻通讯频道越权操作漏洞](https://github.com/googlesky/CVE-2026-104881)
 - [CVE-2026-104773: CKAN注册视图会话固定劫持漏洞](https://github.com/googlesky/CVE-2026-104773)
@@ -1450,6 +1451,11 @@
 - [CVE-2026-136716: Drupal核心的安装器未授权站点接管漏洞](https://github.com/googlesky/CVE-2026-136716)
 - [CVE-2026-132165: Drupal核心的安装器重装远程命令执行漏洞](https://github.com/googlesky/CVE-2026-132165)
 - [CVE-2026-126731: Drupal双因素登录模块的认证绕过漏洞](https://github.com/googlesky/CVE-2026-126731)
+- [CVE-2026-93479: NGINX脚本求值堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-93479)
+- [CVE-2026-99362: Linux内核NFS服务预认证堆溢出漏洞](https://github.com/seguridadentrerios/CVE-2026-99362) | [CVE-2026-99362-b: Linux内核NFS服务预认证堆溢出漏洞](https://github.com/Anhydrite/nfs2root) | [CVE-2026-99362-c: Linux内核NFS服务预认证堆溢出漏洞](https://github.com/al00000000al/nfs2root_demo)
+- [CVE-2026-7275: Moodle谷歌文档仓库路径遍历远程代码执行漏洞](https://github.com/im0xfay/CVE-2026-7275)
+- [CVE-2026-73969: AnsibleForms硬编码密钥与命令注入漏洞](https://github.com/blaipr/ansibleforms-rce-poc)
+- [CVE-2026-133742: Sitefinity上传处理器未授权访问漏洞](https://github.com/tryformy/CVE-2026-133742)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1546,7 +1552,7 @@
 - [CVE-2026-98432: Linux 内核 TCP 释放后重用（UAF）竞争条件漏洞利用 PoC](https://github.com/tc4dy/CVE-2026-98432-PoC-Exploit) | [【Linux提权】CVE-2026-98432-b: Linux 内核 TCP 的 inet_opt 释放后使用漏洞提权](https://github.com/rootagi/CVE-2026-98432) | [【Linux提权】CVE-2026-98432-c: Linux 内核 TCP 的 inet_opt 释放后使用漏洞提权](https://github.com/jackykeung/CVE-2026-98432-Verified-Attack) | [【Linux提权】CVE-2026-98432-d: Linux 内核 ireq_opt 对象释放后使用漏洞提权](https://github.com/ylh440104/cve-2026-98432-chain)
 - [CVE-2026-43499: Android内核futex PI释放后利用提权](https://github.com/Linkenpro/ghostlock-pd2118c-4.19.152) | [【Linux提权】CVE-2026-43499-b: 小米13 的内核 futex PI UAF 漏洞提权](https://github.com/realskyrin/fuxi-temp-root) | [【Linux提权】CVE-2026-43499-c: OnePlus Ace5竞速版GhostLock内核漏洞提权](https://github.com/BlackIce417/root-oplusace5) | [【Linux提权】CVE-2026-43499-d: Samsung内核futex PI UAF获取root权限提权](https://github.com/zhanghangjie/CVE-2026-43499-CYL1) | [【Linux提权】CVE-2026-43499-e: iQOO Neo5 内核 futex PI 释放后使用漏洞提权](https://github.com/stellaqwq/ghostlock-root5-pd2118c)
 - [CVE-2026-120232](https://github.com/Element2023H/CVE-2026-120232-RUST-POC)
-- [【Linux提权】CVE-2026-98260: vivo X200 Pro 的内核 POSIX 定时器 UAF 漏洞提权](https://github.com/whooslizi/infinitycore-x200pro) | [【Linux提权】CVE-2026-98260-b: iQOO Z9 Turbo 的内核 POSIX 定时器 UAF 漏洞提权](https://github.com/Yukaneko520/RootMyZ9Turbo) | [【Linux提权】CVE-2026-98260-c: 三星S24 Ultra定时器UAF内核漏洞提权](https://github.com/orumanayurpanjayat-ux/SamTimer) | [【Linux提权】CVE-2026-98260-d: GhostKey Android内核定时器释放后使用漏洞提权](https://github.com/jonrazta89/SamGhostKey) | [【Linux提权】CVE-2026-98260-e: 小米17 Ultra内核定时器释放后使用漏洞提权](https://github.com/skyrocketingHong/CVE-2026-98260_nezha) | [【Linux提权】CVE-2026-98260-f: 三星S24 Ultra内核定时器释放后使用漏洞提权](https://github.com/Reallyliked21/galaxy-s24u-dzj3-temp-root) | [【Linux提权】CVE-2026-98260-g: Samsung内核POSIX CPU定时器UAF获取root提权](https://github.com/zhanghangjie/CVE-2026-98260-CYL1) | [【Linux提权】CVE-2026-98260-h: Android 内核 POSIX CPU 定时器释放后使用漏洞提权](https://github.com/okk30721-cell/cve-2026-98260-ksu)
+- [【Linux提权】CVE-2026-98260: vivo X200 Pro 的内核 POSIX 定时器 UAF 漏洞提权](https://github.com/whooslizi/infinitycore-x200pro) | [【Linux提权】CVE-2026-98260-b: iQOO Z9 Turbo 的内核 POSIX 定时器 UAF 漏洞提权](https://github.com/Yukaneko520/RootMyZ9Turbo) | [【Linux提权】CVE-2026-98260-c: 三星S24 Ultra定时器UAF内核漏洞提权](https://github.com/orumanayurpanjayat-ux/SamTimer) | [【Linux提权】CVE-2026-98260-d: GhostKey Android内核定时器释放后使用漏洞提权](https://github.com/jonrazta89/SamGhostKey) | [【Linux提权】CVE-2026-98260-e: 小米17 Ultra内核定时器释放后使用漏洞提权](https://github.com/skyrocketingHong/CVE-2026-98260_nezha) | [【Linux提权】CVE-2026-98260-f: 三星S24 Ultra内核定时器释放后使用漏洞提权](https://github.com/Reallyliked21/galaxy-s24u-dzj3-temp-root) | [【Linux提权】CVE-2026-98260-g: Samsung内核POSIX CPU定时器UAF获取root提权](https://github.com/zhanghangjie/CVE-2026-98260-CYL1) | [【Linux提权】CVE-2026-98260-h: Android 内核 POSIX CPU 定时器释放后使用漏洞提权](https://github.com/okk30721-cell/cve-2026-98260-ksu) | [【Linux提权】CVE-2026-98260-i: Android内核POSIX定时器释放后使用漏洞提权](https://github.com/CrystalXYN/cve-2026-98260)
 - [【Linux提权】CVE-2026-43284: Redmi K50的Android内核DirtyFrag任意写漏洞提权](https://github.com/noctide/redmi-k50-temp-root) | [【Linux提权】CVE-2026-43284-b: iQOO Neo7竞速版DirtyFrag页缓存写内核漏洞提权](https://github.com/q181555/pd2232-dirtyfrag)
 - [【Windows提权】CVE-2026-81963: Windows更新栈CBS OnePackage dpx.dll侧加载漏洞提权](https://github.com/BarwSirati/CVE-2026-81963-TrustedDpx)
 - [【Windows提权】CVE-2026-2039819: HWiNFO 内核驱动的 IOCTL 越权访问漏洞提权](https://github.com/MicrosoftARMAssembler/CVE-2026-2039819-PoC)
@@ -1562,6 +1568,7 @@
 - [【Linux提权】CVE-2026-99491: Android Wacom HID驱动的释放后使用漏洞提权](https://github.com/Yunnijian/CVE-2026-99491)
 - [【Windows提权】CVE-2026-69451: Windows fastprox任意用户密码修改漏洞提权](https://github.com/CreeperMPG/PasswordToolCVE)
 - [【Linux提权】CVE-2026-53361: Android 内核 AF_UNIX UAF 凭据覆写漏洞提权](https://github.com/Aoki-Shinshi/CVE-2026-53361)
+- [【Linux提权】CVE-2026-99233: Android内核tracefs伪造环形缓冲区写入漏洞提权](https://github.com/gsymasd/CVE-2026-99233)
 
   
 ## <span id="head6"> PC</span>
@@ -1820,6 +1827,7 @@
 - [CVE-2026-135440: MediaInfoLib的Vorbis解析堆释放后使用漏洞](https://github.com/googlesky/CVE-2026-135440)
 - [CVE-2026-135294: LibreCAD的DXF文件加载整数溢出漏洞](https://github.com/googlesky/CVE-2026-135294)
 - [CVE-2026-136950: Ghostty终端OSC8超链接注入漏洞](https://github.com/googlesky/CVE-2026-136950)
+- [CVE-2026-43720: PS5浏览器WebKit画布释放后使用漏洞](https://github.com/qwecvw/ps5-unix)
 
 
 
