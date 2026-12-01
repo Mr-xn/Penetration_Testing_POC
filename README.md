@@ -300,7 +300,7 @@
 - [CVE-2026-43284](https://github.com/mcxiaochenn/iqooNeo8-V2301A-DirtyFrag) | [CVE-2026-43284-b: 三星手机内核 DirtyFrag 页面缓存写漏洞](https://github.com/Jean7z/DFRoot-DirtyFrag) | [CVE-2026-43284-c: iQOO Neo8 的 DirtyFrag 内核页缓存写漏洞复现](https://github.com/nemoiwkryang/pd2301-dirtyfrag-root)
 - [CVE-2026-122051](https://github.com/carterlasalle/CVE-2026-122051)
 - [CVE-2026-114550](https://github.com/googlesky/CVE-2026-114550)
-- [CVE-2026-98260: 小米17 Pro Max内核的本地提权漏洞](https://github.com/starriv/CVE-2026-98260-Xiaomi-17-Pro-Max) | [CVE-2026-98260-b: 三星S25 FE的timerfd内核漏洞获取Root权限](https://github.com/MocLG/Time-My-Galaxy) | [CVE-2026-98260-c: 荣耀MagicOS内核定时器UAF本地提权漏洞](https://github.com/qq2770355800/ExtractKit) | [CVE-2026-98260-d: vivo Y500i的内核本地提权漏洞](https://github.com/linux-tools/Shark-Root-Folk_for_VIVO_Y500i) | [CVE-2026-98260-e: OPPO Pad 3内核漏洞临时root工具链](https://github.com/Yunxi422/CVE-2026-98260-OPD2405) | [CVE-2026-98260-f: Redmi Note 15 Pro内核漏洞获取root](https://github.com/idk12345-desigh/lapis-mt6878-root) | [CVE-2026-98260-g: 联想TB710FU平板内核漏洞获取root](https://github.com/aoxzh/cve-2026-98260-tb710fu) | [CVE-2026-98260-h: vivo X200 Ultra内核漏洞获取root](https://github.com/aoxzh/cve-2026-98260-vivo-x200-ultra-temproot) | [CVE-2026-98260-i: 三星Galaxy A55内核漏洞获取root权限](https://github.com/minhmc2007/CVE-2026-98260-My-A55) | [CVE-2026-98260-j: GhostKey安卓内核漏洞一键获取root](https://github.com/lovelisy/CVE-2026-98260-GhostKey)
+- [CVE-2026-98260: 小米17 Pro Max内核的本地提权漏洞](https://github.com/starriv/CVE-2026-98260-Xiaomi-17-Pro-Max) | [CVE-2026-98260-b: 三星S25 FE的timerfd内核漏洞获取Root权限](https://github.com/MocLG/Time-My-Galaxy) | [CVE-2026-98260-c: 荣耀MagicOS内核定时器UAF本地提权漏洞](https://github.com/qq2770355800/ExtractKit) | [CVE-2026-98260-d: vivo Y500i的内核本地提权漏洞](https://github.com/linux-tools/Shark-Root-Folk_for_VIVO_Y500i) | [CVE-2026-98260-e: OPPO Pad 3内核漏洞临时root工具链](https://github.com/Yunxi422/CVE-2026-98260-OPD2405) | [CVE-2026-98260-f: Redmi Note 15 Pro内核漏洞获取root](https://github.com/idk12345-desigh/lapis-mt6878-root) | [CVE-2026-98260-g: 联想TB710FU平板内核漏洞获取root](https://github.com/aoxzh/cve-2026-98260-tb710fu) | [CVE-2026-98260-h: vivo X200 Ultra内核漏洞获取root](https://github.com/aoxzh/cve-2026-98260-vivo-x200-ultra-temproot) | [CVE-2026-98260-i: 三星Galaxy A55内核漏洞获取root权限](https://github.com/minhmc2007/CVE-2026-98260-My-A55) | [CVE-2026-98260-j: GhostKey安卓内核漏洞一键获取root](https://github.com/lovelisy/CVE-2026-98260-GhostKey) | [CVE-2026-98260-k: vivo Pad5的POSIX计时器释放后使用漏洞](https://github.com/cv-superding/vivo-pad5-temp-root)
 - [CVE-2026-43499: BlackBerry KEYone内核的本地提权漏洞](https://github.com/giannoccarol/root-key1) | [CVE-2026-43499-b: iQOO Neo5的futex UAF内核漏洞临时Root利用](https://github.com/Viper-Boss/iqoo-neo5-temp-root) | [CVE-2026-43499-c: Fire TV Stick的GhostLock内核漏洞](https://github.com/DarkDevil-937/make-it-root) | [CVE-2026-43499-d: Android arm64内核漏洞ROOT适配框架](https://github.com/igconitoguy/CVE-2026-43499-Poc-Analysis) | [CVE-2026-43499-e: 小米 10S GhostLock 内核本地提权漏洞](https://github.com/Repobor/ghostlock-cve-2026-43499-4.19-thyme) | [CVE-2026-43499-f: iQOO Z6的GhostLock内核漏洞临时root复现](https://github.com/bxffhss/iqoo-z6-temp-root) | [CVE-2026-43499-g: realme RMX3031 GhostLock 内核漏洞利用](https://github.com/rubnet/ghostlock-RMX3031) | [CVE-2026-43499-h: HONOR 9X GhostLock内核futex漏洞](https://github.com/xiaobright/ghostlock-hlk-al00) | [CVE-2026-43499-i: iQOO Neo3的futex内核漏洞获取临时root](https://github.com/Ywbjxk/iQOO-Neo3-temp-root) | [CVE-2026-43499-j: vivo Y76s的GhostLock内核漏洞获取root](https://github.com/barmxds6ch/ghostlock-pd2156)
 - [CVE-2026-58868: Android HEIF 网格图像堆缓冲区溢出漏洞](https://github.com/redfishrouge/CVE-2026-58868-PoC)
 - [CVE-2026-98499: Linux内核Wacom HID驱动的堆越界读漏洞](https://github.com/woshigenm/CVE-2026-98499)
@@ -1230,7 +1230,7 @@
 - [CVE-2026-78818: CyberPanel phpSelection参数注入root RCE](https://github.com/ammarkrblt/CVE-2026-78818-cyberpanel-phpselection-rce)
 - [CVE-2026-86596: s2Member模板注入武器化RCE](https://github.com/Aureels/CVE-2026-86596)
 - [CVE-2026-115290](https://github.com/googlesky/CVE-2026-115290)
-- [CVE-2026-123158: OpenSSH在musl libc下的远程认证绕过漏洞](https://github.com/SkrudjReal/sshhole-exploit) | [CVE-2026-123158-b: OpenSSH 的密码认证绕过漏洞](https://github.com/halilkirazkaya/CVE-2026-123158) | [CVE-2026-123158-c: OpenSSH musl 密码认证绕过漏洞](https://github.com/Galaxy-sc/CVE-2026-123158) | [CVE-2026-123158-d: OpenSSH sshd musl环境密码字段认证绕过](https://github.com/Iperez95-ot/sshole-lab) | [CVE-2026-123158-e: OpenSSH 的 musl libc 环境认证绕过漏洞](https://github.com/pablocerdeira1/CVE-2026-123158) | [CVE-2026-123158-f: OpenSSH在musl环境下的认证绕过漏洞](https://github.com/Doseuser/CVE-2026-123158) | [CVE-2026-123158-g: OpenSSH无PAM密码认证绕过漏洞](https://github.com/douglasmun/CVE-2026-123158_sshole_lab) | [CVE-2026-123158-h: OpenSSH超长口令密码认证绕过漏洞](https://github.com/Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass) | [CVE-2026-123158-i: OpenSSH musl 密码认证绕过漏洞](https://github.com/0xsyr0/CVE-2026-123158-POC) | [CVE-2026-123158-j: Alpine Linux OpenSSH SSHole认证绕过漏洞](https://github.com/iotsec-in/sshole-cve-2026-123158)
+- [CVE-2026-123158: OpenSSH在musl libc下的远程认证绕过漏洞](https://github.com/SkrudjReal/sshhole-exploit) | [CVE-2026-123158-b: OpenSSH 的密码认证绕过漏洞](https://github.com/halilkirazkaya/CVE-2026-123158) | [CVE-2026-123158-c: OpenSSH musl 密码认证绕过漏洞](https://github.com/Galaxy-sc/CVE-2026-123158) | [CVE-2026-123158-d: OpenSSH sshd musl环境密码字段认证绕过](https://github.com/Iperez95-ot/sshole-lab) | [CVE-2026-123158-e: OpenSSH 的 musl libc 环境认证绕过漏洞](https://github.com/pablocerdeira1/CVE-2026-123158) | [CVE-2026-123158-f: OpenSSH在musl环境下的认证绕过漏洞](https://github.com/Doseuser/CVE-2026-123158) | [CVE-2026-123158-g: OpenSSH无PAM密码认证绕过漏洞](https://github.com/douglasmun/CVE-2026-123158_sshole_lab) | [CVE-2026-123158-h: OpenSSH超长口令密码认证绕过漏洞](https://github.com/Dylans7j/CVE-2026-123158-OpenSSH-Auth-Bypass) | [CVE-2026-123158-i: OpenSSH musl 密码认证绕过漏洞](https://github.com/0xsyr0/CVE-2026-123158-POC) | [CVE-2026-123158-j: Alpine Linux OpenSSH SSHole认证绕过漏洞](https://github.com/iotsec-in/sshole-cve-2026-123158) | [CVE-2026-123158-k: OpenSSH在musl libc下的认证绕过漏洞](https://github.com/ch3m1cl/CVE-2026-123158)
 - [CVE-2026-119977: WordPress核心升级窗口竞争导致远程代码执行](https://github.com/tc4dy/CVE-2026-119977-Toolkit) | [CVE-2026-119977-b: WordPress 核心升级窗口 TOCTOU 远程代码执行](https://github.com/BugStealers/CVE-2026-119977) | [CVE-2026-119977-c: WordPress升级暂存路径未授权远程代码执行](https://github.com/BlackHatExploitation/CVE-2026-119977) | [CVE-2026-119977-d: WordPress核心TOCTOU竞态条件授权绕过](https://github.com/cveForge/CVE-2026-119977)
 - [CVE-2026-118569: Drupal fasttoggle模块越权发布任意内容漏洞](https://github.com/yuwkaaa/CVE-2026-118569)
 - [CVE-2026-120491: Wing FTP Server管理页存储型XSS漏洞](https://github.com/3jee/CVE-2026-120491)
@@ -1466,6 +1466,8 @@
 - [CVE-2026-133336: ChronoForms 8的未授权任意文件上传RCE漏洞](https://github.com/Rayaauy/CVE-2026-133336)
 - [CVE-2026-138294: GPAC httpout服务未授权路径遍历任意文件读取](https://github.com/rxsklife/CVE-2026-138294)
 - [CVE-2026-114509: Laravel TokenGuard接口认证绕过漏洞](https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab)
+- [CVE-2026-113425: nginx邮件代理auth_http释放后使用远程代码执行](https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC)
+- [CVE-2026-97152: nanomsg的WebSocket握手缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-97152)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1581,6 +1583,9 @@
 - [【Linux提权】CVE-2026-99233: Android内核tracefs伪造环形缓冲区写入漏洞提权](https://github.com/gsymasd/CVE-2026-99233)
 - [【Linux提权】CVE-2026-31431: Shirudo实验室的AF_ALG splice内核漏洞复现提权](https://github.com/momokii/shirudo-poc)
 - [【Linux提权】CVE-2026-8933: snapd snap-confine符号链接竞态本地权限提升漏洞提权](https://github.com/d4ytox/CVE-2026-8933)
+- [【Linux提权】CVE-2026-99477: Linux内核do_pagemap_scan释放后使用漏洞提权](https://github.com/Adiakys/CVE-2026-99477)
+- [【Windows提权】CVE-2026-88235: Windows CBS服务栈混淆代理任意文件创建漏洞提权](https://github.com/wa6n3r/CVE-2026-88235)
+- [【Linux提权】CVE-2026-109908: libfontenc的setCode堆缓冲区溢出漏洞提权](https://github.com/googlesky/CVE-2026-109908)
 
   
 ## <span id="head6"> PC</span>
@@ -1843,6 +1848,10 @@
 - [CVE-2026-137907: FFmpeg的boxblur滤镜堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-137907)
 - [CVE-2026-111183: GStreamer rtpL16depay堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-111183)
 - [CVE-2026-11824: SQLite FTS5整数下溢导致堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-11824)
+- [CVE-2026-112393: Pillow的TIFF写入堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-112393)
+- [CVE-2026-23876: ImageMagick的XBM解码器堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-23876)
+- [CVE-2026-79591: libxls的字体索引越界读取漏洞](https://github.com/googlesky/CVE-2026-79591)
+- [CVE-2026-138163: Gammu的WAP设置解析堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-138163)
 
 
 
