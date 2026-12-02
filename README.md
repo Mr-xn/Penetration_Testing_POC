@@ -1468,6 +1468,14 @@
 - [CVE-2026-114509: Laravel TokenGuard接口认证绕过漏洞](https://github.com/douglasmun/CVE-2026-114509-LaravelGuard-lab)
 - [CVE-2026-113425: nginx邮件代理auth_http释放后使用远程代码执行](https://github.com/OV-0-VO/CVE-2026-113425-RCE-PoC)
 - [CVE-2026-97152: nanomsg的WebSocket握手缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-97152)
+- [CVE-2026-138445: umami的Reports API SQL注入漏洞](https://github.com/googlesky/CVE-2026-138445)
+- [CVE-2026-106125: Sneeit Framework未授权远程代码执行漏洞](https://github.com/Xeyalm/-CVE-2026-106125-)
+- [CVE-2026-138286: AutoCua的Telegram所有者认证绕过漏洞](https://github.com/googlesky/CVE-2026-138286)
+- [CVE-2026-138223: Databasement的Blade模板注入漏洞](https://github.com/googlesky/CVE-2026-138223)
+- [CVE-2026-105968: Apache Camel角色子串匹配授权绕过漏洞](https://github.com/oscerd/CVE-2026-105968)
+- [CVE-2026-105966: Apache Camel WebSocket认证绕过漏洞](https://github.com/oscerd/CVE-2026-105966)
+- [CVE-2026-103873: Apache Camel SOAP响应内部头泄露漏洞](https://github.com/oscerd/CVE-2026-103873)
+- [CVE-2026-30956: OneUptime跨租户授权绕过漏洞](https://github.com/Zwique/CVE-2026-30956)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1562,7 +1570,7 @@
 - [CVE-2026-17106: CopyEscape - Docker 容器逃逸 / 宿主机任意文件覆盖漏洞 PoC](https://github.com/masasron/CopyEscape-CVE-2026-17106)
 - [CVE-2026-64600: RefluXFS - Linux 内核 XFS 写时复制（CoW）竞争条件本地提权 PoC](https://github.com/litosmartin/CVE-2026-64600-Refluxfs-PoC)
 - [CVE-2026-98432: Linux 内核 TCP 释放后重用（UAF）竞争条件漏洞利用 PoC](https://github.com/tc4dy/CVE-2026-98432-PoC-Exploit) | [【Linux提权】CVE-2026-98432-b: Linux 内核 TCP 的 inet_opt 释放后使用漏洞提权](https://github.com/rootagi/CVE-2026-98432) | [【Linux提权】CVE-2026-98432-c: Linux 内核 TCP 的 inet_opt 释放后使用漏洞提权](https://github.com/jackykeung/CVE-2026-98432-Verified-Attack) | [【Linux提权】CVE-2026-98432-d: Linux 内核 ireq_opt 对象释放后使用漏洞提权](https://github.com/ylh440104/cve-2026-98432-chain)
-- [CVE-2026-43499: Android内核futex PI释放后利用提权](https://github.com/Linkenpro/ghostlock-pd2118c-4.19.152) | [【Linux提权】CVE-2026-43499-b: 小米13 的内核 futex PI UAF 漏洞提权](https://github.com/realskyrin/fuxi-temp-root) | [【Linux提权】CVE-2026-43499-c: OnePlus Ace5竞速版GhostLock内核漏洞提权](https://github.com/BlackIce417/root-oplusace5) | [【Linux提权】CVE-2026-43499-d: Samsung内核futex PI UAF获取root权限提权](https://github.com/zhanghangjie/CVE-2026-43499-CYL1) | [【Linux提权】CVE-2026-43499-e: iQOO Neo5 内核 futex PI 释放后使用漏洞提权](https://github.com/stellaqwq/ghostlock-root5-pd2118c)
+- [CVE-2026-43499: Android内核futex PI释放后利用提权](https://github.com/Linkenpro/ghostlock-pd2118c-4.19.152) | [【Linux提权】CVE-2026-43499-b: 小米13 的内核 futex PI UAF 漏洞提权](https://github.com/realskyrin/fuxi-temp-root) | [【Linux提权】CVE-2026-43499-c: OnePlus Ace5竞速版GhostLock内核漏洞提权](https://github.com/BlackIce417/root-oplusace5) | [【Linux提权】CVE-2026-43499-d: Samsung内核futex PI UAF获取root权限提权](https://github.com/zhanghangjie/CVE-2026-43499-CYL1) | [【Linux提权】CVE-2026-43499-e: iQOO Neo5 内核 futex PI 释放后使用漏洞提权](https://github.com/stellaqwq/ghostlock-root5-pd2118c) | [【Linux提权】CVE-2026-43499-f: iQOO Z9x的futex内核释放后使用漏洞提权](https://github.com/zephyr-xiao/z9x-ghostlock)
 - [CVE-2026-120232](https://github.com/Element2023H/CVE-2026-120232-RUST-POC)
 - [【Linux提权】CVE-2026-98260: vivo X200 Pro 的内核 POSIX 定时器 UAF 漏洞提权](https://github.com/whooslizi/infinitycore-x200pro) | [【Linux提权】CVE-2026-98260-b: iQOO Z9 Turbo 的内核 POSIX 定时器 UAF 漏洞提权](https://github.com/Yukaneko520/RootMyZ9Turbo) | [【Linux提权】CVE-2026-98260-c: 三星S24 Ultra定时器UAF内核漏洞提权](https://github.com/orumanayurpanjayat-ux/SamTimer) | [【Linux提权】CVE-2026-98260-d: GhostKey Android内核定时器释放后使用漏洞提权](https://github.com/jonrazta89/SamGhostKey) | [【Linux提权】CVE-2026-98260-e: 小米17 Ultra内核定时器释放后使用漏洞提权](https://github.com/skyrocketingHong/CVE-2026-98260_nezha) | [【Linux提权】CVE-2026-98260-f: 三星S24 Ultra内核定时器释放后使用漏洞提权](https://github.com/Reallyliked21/galaxy-s24u-dzj3-temp-root) | [【Linux提权】CVE-2026-98260-g: Samsung内核POSIX CPU定时器UAF获取root提权](https://github.com/zhanghangjie/CVE-2026-98260-CYL1) | [【Linux提权】CVE-2026-98260-h: Android 内核 POSIX CPU 定时器释放后使用漏洞提权](https://github.com/okk30721-cell/cve-2026-98260-ksu) | [【Linux提权】CVE-2026-98260-i: Android内核POSIX定时器释放后使用漏洞提权](https://github.com/CrystalXYN/cve-2026-98260) | [【Linux提权】CVE-2026-98260-j: TimerRoot的Android内核POSIX计时器UAF漏洞提权](https://github.com/laobinggunzhao-lab/TimerRoot-Next)
 - [【Linux提权】CVE-2026-43284: Redmi K50的Android内核DirtyFrag任意写漏洞提权](https://github.com/noctide/redmi-k50-temp-root) | [【Linux提权】CVE-2026-43284-b: iQOO Neo7竞速版DirtyFrag页缓存写内核漏洞提权](https://github.com/q181555/pd2232-dirtyfrag)
@@ -1577,9 +1585,9 @@
 - [【Windows提权】CVE-2026-38194: CorMem驱动的内核驱动映射漏洞利用提权](https://github.com/269s/Vuln-Driver-Mapper)
 - [【Linux提权】CVE-2026-95518: Pardus安装器TOCTOU包替换漏洞提权](https://github.com/ozcanpng/CVE-2026-95518)
 - [【Windows提权】CVE-2026-97798: Windows WER的子进程参数篡改漏洞提权](https://github.com/noname2kz/LPE_CVE-2026-97798_Research)
-- [【Linux提权】CVE-2026-99491: Android Wacom HID驱动的释放后使用漏洞提权](https://github.com/Yunnijian/CVE-2026-99491) | [【Linux提权】CVE-2026-99491-b: uhidroot的Android内核UAF漏洞利用工具提权](https://github.com/aapplle/uhidroot) | [【Linux提权】CVE-2026-99491-c: PD2505的Android内核UAF漏洞利用工具提权](https://github.com/jing032-ai/pd2505-oneroot)
+- [【Linux提权】CVE-2026-99491: Android Wacom HID驱动的释放后使用漏洞提权](https://github.com/Yunnijian/CVE-2026-99491) | [【Linux提权】CVE-2026-99491-b: uhidroot的Android内核UAF漏洞利用工具提权](https://github.com/aapplle/uhidroot) | [【Linux提权】CVE-2026-99491-c: PD2505的Android内核UAF漏洞利用工具提权](https://github.com/jing032-ai/pd2505-oneroot) | [【Linux提权】CVE-2026-99491-d: StepX Neo的wacom HID释放后使用漏洞提权](https://github.com/wsztdd-ui/StepX-Neo-CVE-2026-99491)
 - [【Windows提权】CVE-2026-69451: Windows fastprox任意用户密码修改漏洞提权](https://github.com/CreeperMPG/PasswordToolCVE)
-- [【Linux提权】CVE-2026-53361: Android 内核 AF_UNIX UAF 凭据覆写漏洞提权](https://github.com/Aoki-Shinshi/CVE-2026-53361) | [【Linux提权】CVE-2026-53361-b: ExtractKit的Android内核UAF漏洞利用链提权](https://github.com/Subtle-profound/ExtractKit-53361)
+- [【Linux提权】CVE-2026-53361: Android 内核 AF_UNIX UAF 凭据覆写漏洞提权](https://github.com/Aoki-Shinshi/CVE-2026-53361) | [【Linux提权】CVE-2026-53361-b: ExtractKit的Android内核UAF漏洞利用链提权](https://github.com/Subtle-profound/ExtractKit-53361) | [【Linux提权】CVE-2026-53361-c: Linux内核AF_UNIX垃圾回收释放后使用漏洞提权](https://github.com/woshigenm/CVE-2026-53361)
 - [【Linux提权】CVE-2026-99233: Android内核tracefs伪造环形缓冲区写入漏洞提权](https://github.com/gsymasd/CVE-2026-99233)
 - [【Linux提权】CVE-2026-31431: Shirudo实验室的AF_ALG splice内核漏洞复现提权](https://github.com/momokii/shirudo-poc)
 - [【Linux提权】CVE-2026-8933: snapd snap-confine符号链接竞态本地权限提升漏洞提权](https://github.com/d4ytox/CVE-2026-8933)
@@ -1852,6 +1860,7 @@
 - [CVE-2026-23876: ImageMagick的XBM解码器堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-23876)
 - [CVE-2026-79591: libxls的字体索引越界读取漏洞](https://github.com/googlesky/CVE-2026-79591)
 - [CVE-2026-138163: Gammu的WAP设置解析堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-138163)
+- [CVE-2026-120431: Netpbm sgitopnm堆缓冲区溢出漏洞](https://github.com/googlesky/CVE-2026-120431)
 
 
 
