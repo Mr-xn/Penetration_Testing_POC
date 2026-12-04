@@ -1487,6 +1487,13 @@
 - [CVE-2026-137181: OpenFGA取消请求时返回错误授权结果漏洞](https://github.com/googlesky/CVE-2026-137181)
 - [CVE-2026-118515: Symfony Serializer的上传文件对象任意文件访问漏洞](https://github.com/googlesky/CVE-2026-118515)
 - [CVE-2026-137199: cross-spawn的Windows批处理参数命令注入漏洞](https://github.com/googlesky/CVE-2026-137199)
+- [CVE-2026-124827: Django的GeoDjango RasterField任意文件写入漏洞](https://github.com/joshuavanderpoll/CVE-2026-124827)
+- [CVE-2026-137182: Tinyauth的X-Original-URL认证绕过漏洞](https://github.com/googlesky/CVE-2026-137182)
+- [CVE-2026-137189: jupyter-mcp-server的Host头伪造认证绕过漏洞](https://github.com/googlesky/CVE-2026-137189)
+- [CVE-2026-121971: Symfony ScopingHttpClient的凭证泄露漏洞](https://github.com/googlesky/CVE-2026-121971)
+- [CVE-2026-94562: NukeViet自定义字段的回调RCE漏洞](https://github.com/googlesky/CVE-2026-94562)
+- [CVE-2026-61832: NukeViet扩展商店的PHP对象注入RCE漏洞](https://github.com/googlesky/CVE-2026-61832)
+- [CVE-2026-118513: Symfony X509Authenticator的身份伪造漏洞](https://github.com/googlesky/CVE-2026-118513)
    
    
 ## <span id="head5"> 提权辅助相关</span>
