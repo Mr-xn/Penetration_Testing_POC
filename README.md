@@ -1487,7 +1487,7 @@
 - [CVE-2026-137181: OpenFGA取消请求时返回错误授权结果漏洞](https://github.com/googlesky/CVE-2026-137181)
 - [CVE-2026-118515: Symfony Serializer的上传文件对象任意文件访问漏洞](https://github.com/googlesky/CVE-2026-118515)
 - [CVE-2026-137199: cross-spawn的Windows批处理参数命令注入漏洞](https://github.com/googlesky/CVE-2026-137199)
-- [CVE-2026-124827: Django的GeoDjango RasterField任意文件写入漏洞](https://github.com/joshuavanderpoll/CVE-2026-124827)
+- [CVE-2026-124827: Django的GeoDjango RasterField任意文件写入漏洞](https://github.com/joshuavanderpoll/CVE-2026-124827) | [CVE-2026-124827-b: Django GeoDjango RasterField 任意文件写入RCE](https://github.com/kaizensecurity/CVE-2026-124827) | [CVE-2026-124827-c: Django GeoDjango RasterField 任意文件写入RCE](https://github.com/Christbowel/CVE-2026-124827-POC)
 - [CVE-2026-137182: Tinyauth的X-Original-URL认证绕过漏洞](https://github.com/googlesky/CVE-2026-137182)
 - [CVE-2026-137189: jupyter-mcp-server的Host头伪造认证绕过漏洞](https://github.com/googlesky/CVE-2026-137189)
 - [CVE-2026-121971: Symfony ScopingHttpClient的凭证泄露漏洞](https://github.com/googlesky/CVE-2026-121971)
@@ -1500,6 +1500,13 @@
 - [CVE-2026-10054: Eclipse Theia WebSocket源校验绕过远程命令执行漏洞](https://github.com/googlesky/CVE-2026-10054)
 - [CVE-2026-10055: Eclipse Theia请求服务SSRF内部信息读取漏洞](https://github.com/googlesky/CVE-2026-10055)
 - [CVE-2026-69180: TastyIgniter Stripe Webhook签名绕过订单欺诈漏洞](https://github.com/googlesky/CVE-2026-69180)
+- [CVE-2026-135273: WP Directory Kit 未授权SQL注入漏洞](https://github.com/rxsklife/CVE-2026-135273)
+- [CVE-2026-109652: ERPNext 服务端模板注入漏洞](https://github.com/lukasz-rybak/erpnext-cve)
+- [CVE-2026-42140: XWiki PlantUML 宏服务端请求伪造漏洞](https://github.com/lukasz-rybak/xwiki-cve)
+- [CVE-2026-137330: vBulletin 反序列化远程代码执行漏洞](https://github.com/Christbowel/CVE-2026-137330-POC)
+- [CVE-2026-135390: Pion DTLS 会话恢复客户端认证绕过漏洞](https://github.com/googlesky/CVE-2026-135390)
+- [CVE-2026-133347: Joomla 文件缓存PHP对象注入漏洞](https://github.com/joshuavanderpoll/CVE-2026-133347)
+- [CVE-2026-33017: Langflow 未授权远程代码执行漏洞](https://github.com/K3ysTr0K3R/CVE-2026-33017)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1619,7 +1626,7 @@
 - [【Windows提权】CVE-2026-88235: Windows CBS服务栈混淆代理任意文件创建漏洞提权](https://github.com/wa6n3r/CVE-2026-88235)
 - [【Linux提权】CVE-2026-109908: libfontenc的setCode堆缓冲区溢出漏洞提权](https://github.com/googlesky/CVE-2026-109908)
 - [【Linux提权】CVE-2026-133445: Ubuntu gdm 的 PAM 环境变量注入漏洞提权](https://github.com/piratemoo/CVE-2026-133445-nday-gdmoo)
-- [【Linux提权】CVE-2026-98232: USB2Shell的SCSI CDL栈缓冲区越界漏洞提权](https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit)
+- [【Linux提权】CVE-2026-98232: USB2Shell的SCSI CDL栈缓冲区越界漏洞提权](https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit) | [【Linux提权】CVE-2026-98232-b: Linux内核SCSI CDL栈越界读写漏洞提权](https://github.com/SanWRoot/USB2Shell-POC)
 
   
 ## <span id="head6"> PC</span>
