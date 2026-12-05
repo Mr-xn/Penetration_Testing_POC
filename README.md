@@ -1494,6 +1494,12 @@
 - [CVE-2026-94562: NukeViet自定义字段的回调RCE漏洞](https://github.com/googlesky/CVE-2026-94562)
 - [CVE-2026-61832: NukeViet扩展商店的PHP对象注入RCE漏洞](https://github.com/googlesky/CVE-2026-61832)
 - [CVE-2026-118513: Symfony X509Authenticator的身份伪造漏洞](https://github.com/googlesky/CVE-2026-118513)
+- [CVE-2026-85400: TYPO3调度器命令权限提升至系统维护者漏洞](https://github.com/googlesky/CVE-2026-85400)
+- [CVE-2026-63192: Bahmni Core附加搜索参数SQL注入漏洞](https://github.com/googlesky/CVE-2026-63192)
+- [CVE-2026-63194: Bahmni Core CSV导入路径穿越任意文件写入漏洞](https://github.com/googlesky/CVE-2026-63194)
+- [CVE-2026-10054: Eclipse Theia WebSocket源校验绕过远程命令执行漏洞](https://github.com/googlesky/CVE-2026-10054)
+- [CVE-2026-10055: Eclipse Theia请求服务SSRF内部信息读取漏洞](https://github.com/googlesky/CVE-2026-10055)
+- [CVE-2026-69180: TastyIgniter Stripe Webhook签名绕过订单欺诈漏洞](https://github.com/googlesky/CVE-2026-69180)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1603,7 +1609,7 @@
 - [【Windows提权】CVE-2026-38194: CorMem驱动的内核驱动映射漏洞利用提权](https://github.com/269s/Vuln-Driver-Mapper)
 - [【Linux提权】CVE-2026-95518: Pardus安装器TOCTOU包替换漏洞提权](https://github.com/ozcanpng/CVE-2026-95518)
 - [【Windows提权】CVE-2026-97798: Windows WER的子进程参数篡改漏洞提权](https://github.com/noname2kz/LPE_CVE-2026-97798_Research)
-- [【Linux提权】CVE-2026-99491: Android Wacom HID驱动的释放后使用漏洞提权](https://github.com/Yunnijian/CVE-2026-99491) | [【Linux提权】CVE-2026-99491-b: uhidroot的Android内核UAF漏洞利用工具提权](https://github.com/aapplle/uhidroot) | [【Linux提权】CVE-2026-99491-c: PD2505的Android内核UAF漏洞利用工具提权](https://github.com/jing032-ai/pd2505-oneroot) | [【Linux提权】CVE-2026-99491-d: StepX Neo的wacom HID释放后使用漏洞提权](https://github.com/wsztdd-ui/StepX-Neo-CVE-2026-99491)
+- [【Linux提权】CVE-2026-99491: Android Wacom HID驱动的释放后使用漏洞提权](https://github.com/Yunnijian/CVE-2026-99491) | [【Linux提权】CVE-2026-99491-b: uhidroot的Android内核UAF漏洞利用工具提权](https://github.com/aapplle/uhidroot) | [【Linux提权】CVE-2026-99491-c: PD2505的Android内核UAF漏洞利用工具提权](https://github.com/jing032-ai/pd2505-oneroot) | [【Linux提权】CVE-2026-99491-d: StepX Neo的wacom HID释放后使用漏洞提权](https://github.com/wsztdd-ui/StepX-Neo-CVE-2026-99491) | [【Linux提权】CVE-2026-99491-e: 三星Galaxy S25内核wacom触摸输入释放后使用漏洞提权](https://github.com/gsmchen/CVE-2026-99491-SAMSUNG-S25-POC)
 - [【Windows提权】CVE-2026-69451: Windows fastprox任意用户密码修改漏洞提权](https://github.com/CreeperMPG/PasswordToolCVE)
 - [【Linux提权】CVE-2026-53361: Android 内核 AF_UNIX UAF 凭据覆写漏洞提权](https://github.com/Aoki-Shinshi/CVE-2026-53361) | [【Linux提权】CVE-2026-53361-b: ExtractKit的Android内核UAF漏洞利用链提权](https://github.com/Subtle-profound/ExtractKit-53361) | [【Linux提权】CVE-2026-53361-c: Linux内核AF_UNIX垃圾回收释放后使用漏洞提权](https://github.com/woshigenm/CVE-2026-53361)
 - [【Linux提权】CVE-2026-99233: Android内核tracefs伪造环形缓冲区写入漏洞提权](https://github.com/gsymasd/CVE-2026-99233)
