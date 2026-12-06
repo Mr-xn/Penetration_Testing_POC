@@ -3869,6 +3869,8 @@
 - [CVE-2026-9762：IBM JCC getConnection 触发反序列化链分析](./books/CVE-2026-9762%EF%BC%9AIBM%20JCC%20getConnection%20%E8%A7%A6%E5%8F%91%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E9%93%BE%E5%88%86%E6%9E%90.md)
 - [Groovy 沙箱绕过技术分析-以Apache Syncope为例的多版本RCE绕过](./books/Groovy%20%E6%B2%99%E7%AE%B1%E7%BB%95%E8%BF%87%E6%8A%80%E6%9C%AF%E5%88%86%E6%9E%90-%E4%BB%A5Apache%20Syncope%E4%B8%BA%E4%BE%8B%E7%9A%84%E5%A4%9A%E7%89%88%E6%9C%ACRCE%E7%BB%95%E8%BF%87.md)
 - [有意思的ssrf绕过（urlparse 和 urllib3反斜杠解析差异）](./books/%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84ssrf%E7%BB%95%E8%BF%87%EF%BC%88urlparse%20%E5%92%8C%20urllib3%E5%8F%8D%E6%96%9C%E6%9D%A0%E8%A7%A3%E6%9E%90%E5%B7%AE%E5%BC%82%EF%BC%89.md)
+- [AllAboutBugBounty（Bug Bounty 知识与技巧合集）](https://github.com/daffainfo/AllAboutBugBounty)
+- [awesome-cybersecurity-MCP（网络安全 MCP 资源合集）](https://github.com/JoasASantos/awesome-cybersecurity-MCP)
 
 
 ## <span id="head9"> 说明</span>
