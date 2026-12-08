@@ -1513,6 +1513,7 @@
 - [CVE-2026-142596: Mongoose 投影净化绕过导致敏感字段泄露漏洞](https://github.com/googlesky/CVE-2026-142596)
 - [CVE-2026-133469: Xen Orchestra 空对象令牌认证绕过漏洞](https://github.com/alpha-bet-404/CVE-2026-133469-Exploit)
 - [CVE-2026-136988: WooCommerce EPO插件未授权文件上传RCE](https://github.com/im0xfay/CVE-2026-136988)
+- [CVE-2026-64883: dotCMS WebDAV路径穿越远程代码执行漏洞](https://github.com/Oramkz/CVE-2026-64883)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1634,6 +1635,8 @@
 - [【Linux提权】CVE-2026-133445: Ubuntu gdm 的 PAM 环境变量注入漏洞提权](https://github.com/piratemoo/CVE-2026-133445-nday-gdmoo)
 - [【Linux提权】CVE-2026-98232: USB2Shell的SCSI CDL栈缓冲区越界漏洞提权](https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit) | [【Linux提权】CVE-2026-98232-b: Linux内核SCSI CDL栈越界读写漏洞提权](https://github.com/SanWRoot/USB2Shell-POC)
 - [【Linux提权】CVE-2026-83603: Netdata ndsudo 反序列化 root 命令执行漏洞提权](https://github.com/ice-wzl/Netdata-CVE-2026-83603)
+- [【Linux提权】CVE-2026-99490: Wacom驱动的shared pen释放后使用漏洞提权](https://github.com/Aoki-Shinshi/CVE-2026-99490)
+- [【Linux提权】CVE-2026-99235: 荣耀PTP-AN70内核tracefs直方图释放后使用漏洞提权](https://github.com/FatBrother1/CVE-2026-99235-f171)
 
   
 ## <span id="head6"> PC</span>
