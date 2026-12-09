@@ -1914,6 +1914,10 @@
 - [CVE-2026-134019: PyTables的HDF5属性反序列化远程代码执行漏洞](https://github.com/googlesky/CVE-2026-134019)
 - [CVE-2026-125742: 7-Zip CAB LZX 解码堆越界写命令执行漏洞](https://github.com/ThomasAtlantis/CVE-2026-125742)
 - [CVE-2026-86974: WebKitJavaScriptCore的类型混淆漏洞](https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control)
+- [CVE-2026-142748: NemesIIS，Microsoft IIS + ASP.NET Framework 未授权远程代码执行漏洞复现](https://github.com/stevenyu113228/nemesiis-cve-2026-142748)
+- [CVE-2026-142748: NemesIIS 未授权远程代码执行漏洞通用利用工具（含一键反弹Shell）](https://github.com/cssxn/CVE-2026-142748)
+- [CVE-2026-142748: NemesIIS，IIS + ASP.NET Framework 未授权远程代码执行漏洞 PoC](https://github.com/dinosn/CVE-2026-142748)
+- [CVE-2026-142748: NemesIIS-CVE-2026-142748，IIS + ASP.NET Framework 未授权远程代码执行漏洞利用工具](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748)
 
 
 
