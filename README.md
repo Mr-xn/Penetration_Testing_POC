@@ -1914,6 +1914,16 @@
 - [CVE-2026-134019: PyTables的HDF5属性反序列化远程代码执行漏洞](https://github.com/googlesky/CVE-2026-134019)
 - [CVE-2026-125742: 7-Zip CAB LZX 解码堆越界写命令执行漏洞](https://github.com/ThomasAtlantis/CVE-2026-125742)
 - [CVE-2026-86974: WebKitJavaScriptCore的类型混淆漏洞](https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control)
+- [CVE-2026-142748: NemesIIS，Microsoft IIS + ASP.NET Framework 未授权远程代码执行漏洞复现](https://github.com/stevenyu113228/nemesiis-cve-2026-142748)
+- [CVE-2026-142748: NemesIIS 未授权远程代码执行漏洞通用利用工具（含一键反弹Shell）](https://github.com/cssxn/CVE-2026-142748)
+- [CVE-2026-142748: NemesIIS，IIS + ASP.NET Framework 未授权远程代码执行漏洞 PoC](https://github.com/dinosn/CVE-2026-142748)
+- [CVE-2026-142748: NemesIIS-CVE-2026-142748，IIS + ASP.NET Framework 未授权远程代码执行漏洞利用工具](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748)
+- [CVE-2026-145705: iis2bleed，Windows http.sys HTTP/2 多范围请求越界读取信息泄露漏洞 PoC](https://github.com/Ibonok/CVE-2026-145705-Poc)
+- [CVE-2026-145705: iis2bleed 漏洞技术分析（Windows HTTP.sys 内存泄露）](https://github.com/achrafzaryouh/CVE-2026-145705)
+- [CVE-2026-145705: iis2bleed 漏洞指纹探测/验证扫描器（仅检测不利用）](https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner)
+- [CVE-2026-145705 (iis2bleed) 与 CVE-2026-142748 (NemesIIS) 攻击检测特征/IOCs 汇总](https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs)
+- [IIS2Bleed Radar：面向 iis2bleed (CVE-2026-145705) 与 NemesIIS (CVE-2026-142748) 的资产发现与风险排查桌面工具](https://github.com/Secragon/iis2bleed-radar)
+- [NemesIIS 与 iis2bleed 的 FortiGate IPS 检测特征签名及部署指南](https://github.com/Scorp10N/iis-fortigate-ips-signatures)
 
 
 
