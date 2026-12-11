@@ -1520,12 +1520,18 @@
 - [CVE-2026-64853: Versity Gateway CopyObject路径遍历文件读取漏洞](https://github.com/googlesky/CVE-2026-64853)
 - [CVE-2026-147017: MISP受保护事件完整性绕过漏洞](https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed)
 - [CVE-2026-135626: WordPress Simple Membership贡献者至管理员权限提升漏洞](https://github.com/5ilver-bullet/cve-2026-135626-lab)
-- [CVE-2026-142748: NemesIIS单请求未认证远程代码执行漏洞](https://github.com/Hann1bl3L3ct3r/NemesIIS) | [CVE-2026-142748-b: IIS NemesIIS未认证RCE快速验证脚本](https://github.com/SwiftSecur/CVE-2026-142748) | [CVE-2026-142748-c: NemesIIS路径混淆单请求RCE漏洞](https://github.com/HackSpeak/CVE-2026-142748) | [CVE-2026-142748-d: NemesIIS未授权RCE批量扫描验证漏洞](https://github.com/Sachinart/CVE-2026-142748) | [CVE-2026-142748-e: NemesIIS未授权RCE交互利用工具](https://github.com/ynsmroztas/IISniper) | [CVE-2026-142748-f: NemesIIS路径混淆VB注入RCE验证工具](https://github.com/um3b0shi/nemesiis-shell)
+- [CVE-2026-142748: NemesIIS单请求未认证远程代码执行漏洞](https://github.com/Hann1bl3L3ct3r/NemesIIS) | [CVE-2026-142748-b: IIS NemesIIS未认证RCE快速验证脚本](https://github.com/SwiftSecur/CVE-2026-142748) | [CVE-2026-142748-c: NemesIIS路径混淆单请求RCE漏洞](https://github.com/HackSpeak/CVE-2026-142748) | [CVE-2026-142748-d: NemesIIS未授权RCE批量扫描验证漏洞](https://github.com/Sachinart/CVE-2026-142748) | [CVE-2026-142748-e: NemesIIS未授权RCE交互利用工具](https://github.com/ynsmroztas/IISniper) | [CVE-2026-142748-f: NemesIIS路径混淆VB注入RCE验证工具](https://github.com/um3b0shi/nemesiis-shell) | [CVE-2026-142748-g: IIS与ASP.NET的未授权远程代码执行漏洞](https://github.com/13337356453/CVE-2026-142748) | [CVE-2026-142748-h: ASP.NET的URL路径注入远程代码执行漏洞](https://github.com/mverschu/CVE-2026-142748) | [CVE-2026-142748-i: IIS与ASP.NET的未授权远程代码执行漏洞](https://github.com/r0otsec/nemesiis-poc) | [CVE-2026-142748-j: IIS与ASP.NET的未授权远程代码执行漏洞](https://github.com/Rex50527/CVE-2026-142748) | [CVE-2026-142748-k: IIS与ASP.NET的未授权远程代码执行漏洞](https://github.com/godylockz/CVE-2026-142748)
 - [CVE-2026-110481: Apache Camel camel-milo证书校验缺失漏洞](https://github.com/oscerd/CVE-2026-110481)
 - [CVE-2026-111476: Apache Camel camel-undertow生产器CRLF注入漏洞](https://github.com/oscerd/CVE-2026-111476)
 - [CVE-2026-115278: Apache Camel Vertx组件自定义信任管理器失效漏洞](https://github.com/oscerd/CVE-2026-115278)
 - [CVE-2026-132828: Apache Camel vertx-http明文传输敏感信息漏洞](https://github.com/oscerd/CVE-2026-132828)
 - [CVE-2026-129902: Apache Camel camel-ftp文件名CRLF命令注入漏洞](https://github.com/oscerd/CVE-2026-129902)
+- [CVE-2026-107486: camel-thrift的SSL配置明文传输漏洞](https://github.com/oscerd/CVE-2026-107486)
+- [CVE-2026-107505: camel-thrift的双向TLS认证绕过漏洞](https://github.com/oscerd/CVE-2026-107505)
+- [CVE-2026-110477: camel-graphql跨域重定向凭据泄露漏洞](https://github.com/oscerd/CVE-2026-110477)
+- [CVE-2026-111556: camel-elasticsearch跨域重定向凭据泄露漏洞](https://github.com/oscerd/CVE-2026-111556)
+- [CVE-2026-111557: Camel ES Rest Client跨域重定向凭据泄露漏洞](https://github.com/oscerd/CVE-2026-111557)
+- [CVE-2026-111558: camel-opensearch跨域重定向凭据泄露漏洞](https://github.com/oscerd/CVE-2026-111558)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1651,6 +1657,7 @@
 - [【Linux提权】CVE-2026-99235: 荣耀PTP-AN70内核tracefs直方图释放后使用漏洞提权](https://github.com/FatBrother1/CVE-2026-99235-f171)
 - [【Windows提权】CVE-2026-35418: cldflt.sys驱动的释放后使用漏洞提权](https://github.com/0xUnd3adBeef/CVE-2026-35418-rePOC)
 - [【Linux提权】CVE-2026-143147: Linux内核XFRM AH隧道skb_shared_info越界写漏洞提权](https://github.com/tsalulsatou/CVE-2026-143147-PoC)
+- [【Linux提权】CVE-2026-143152: Linux内核kTLS接收路径的释放后利用漏洞提权](https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152)
 
   
 ## <span id="head6"> PC</span>
