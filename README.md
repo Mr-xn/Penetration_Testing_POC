@@ -1540,6 +1540,7 @@
 - [CVE-2026-15347: Easy Upload Files插件未授权SQL注入](https://github.com/rxsklife/CVE-2026-15347)
 - [CVE-2026-145783: pgAdmin4 Kerberos认证绕过漏洞](https://github.com/googlesky/CVE-2026-145783)
 - [CVE-2026-105519: IIS 受保护源码泄露与 ViewState 反序列化漏洞](https://github.com/dinosn/CVE-2026-105519)
+- [CVE-2026-142383: Fortinet FortiGate FG-IR-26-280 漏洞利用](https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280)
    
    
 ## <span id="head5"> 提权辅助相关</span>
