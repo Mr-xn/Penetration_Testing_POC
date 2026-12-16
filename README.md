@@ -1213,7 +1213,7 @@
 - [友加畅捷管理系统标准版 UnitCreateDynamicGridHead接口SQL注入漏洞](https://mrxn.net/jswz/youjiasoft-Saler-Unit_CreateDynamicGridHead-sqli.html)
 - [友加畅捷管理系统标准版 StorageInfoUpdateProductListPrtTimes接口SQL注入漏洞](https://mrxn.net/jswz/youjiasoft-StorageInfo-UpdateProductListPrtTimes-sqli.html)
 - [PHP2SHELL: CVE-2026-109618-CVE-2026-109619-PHP会话上传进度状态残留全链研究之WordPress默认PHP环境下的RCE漏洞](https://mrxn.net/jswz/php2shell-cve-2026-109618-php-session-state-uaf-rce.html)
-- [CVE-2026-109619-b: PHP mod_php 会话状态残留 RCE 漏洞](https://github.com/blkph0x/CVE-2026-109619-ZendPipelineLab) | [CVE-2026-109619-b: PHP 会话上传进度 LFI 注入远程代码执行漏洞](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI) | [CVE-2026-109619-c: Archivist 靶机的会话上传进度攻击链复现](https://github.com/luckythandel/archivist-vm) | [CVE-2026-109619-d: PHP2Shell请求头放大与堆利用远程代码执行漏洞](https://github.com/NewbieMt/php2shell-header-amplification-poc)
+- [CVE-2026-109619-b: PHP mod_php 会话状态残留 RCE 漏洞](https://github.com/blkph0x/CVE-2026-109619-ZendPipelineLab) | [CVE-2026-109619-b: PHP 会话上传进度 LFI 注入远程代码执行漏洞](https://github.com/Oresti-Jorgjiu/CVE-2026-109619-Alpine-SessionLFI) | [CVE-2026-109619-c: Archivist 靶机的会话上传进度攻击链复现](https://github.com/luckythandel/archivist-vm) | [CVE-2026-109619-d: PHP2Shell请求头放大与堆利用远程代码执行漏洞](https://github.com/NewbieMt/php2shell-header-amplification-poc) | [CVE-2026-109619-e: PHP跨请求释放后使用漏洞复现](https://github.com/iosif2/CVE-2026-109619-Cross-Request-UAF-Reproduction)
 - [友加畅捷管理系统标准版 downloadzt接口任意文件读取漏洞](https://mrxn.net/jswz/youjiasoft-Sysconfig-downloadzt-sqli.html)
 - [友加畅捷管理系统标准版 NewZtManager接口未授权访问致信息泄露漏洞](https://mrxn.net/jswz/youjiasoft-env-setup-2.html)
 - [友加畅捷管理系统标准版 getSysSetInfo与GetZtnameSet接口未授权访问漏洞](https://mrxn.net/jswz/youjiasoft-Sysconfig-GetZtnameSet-file-read.html)
@@ -1548,11 +1548,14 @@
 - [CVE-2026-95858: CircleCI MCP Server 未授权远程代码执行漏洞](https://github.com/googlesky/CVE-2026-95858)
 - [CVE-2026-144346: JetAppointment 未授权 PHP 对象注入漏洞](https://github.com/im0xfay/CVE-2026-144346)
 - [CVE-2026-141275: Ivanti vTM未签名SAML响应的管理员认证绕过漏洞](https://github.com/ex-cal1bur/CVE-2026-141275)
-- [CVE-2026-137827: Apache mod_http2反向DNS竞态的堆损坏漏洞](https://github.com/dexteon/CVE-2026-137827-poc) | [CVE-2026-137827-b: Apache mod_http2反向DNS竞态的堆损坏漏洞](https://github.com/dexteon/cve-2026-137827-apache-http2-poc)
+- [CVE-2026-137827: Apache mod_http2反向DNS竞态的堆损坏漏洞](https://github.com/dexteon/CVE-2026-137827-poc) | [CVE-2026-137827-b: Apache mod_http2反向DNS竞态的堆损坏漏洞](https://github.com/dexteon/cve-2026-137827-apache-http2-poc) | [CVE-2026-137827-c: Apache mod_http2共享地址池竞态内存破坏](https://github.com/basesixtythree/B63-POC-CVE-2026-137827)
 - [CVE-2026-141110: NetScaler SDX管理服务未授权命令执行漏洞](https://github.com/dinosn/CVE-2026-141110)
 - [CVE-2026-116991: MeshCentral批量上传路径遍历任意文件写入漏洞](https://github.com/M8seven/cve-2026-116991-meshcentral-upload-path-traversal)
 - [CVE-2026-140097: Vite开发服务器模块ID注入远程代码执行漏洞](https://github.com/radvansec/CVE-2026-140097)
 - [CVE-2026-150674: better-auth邮箱口令重置的认证绕过漏洞](https://github.com/googlesky/CVE-2026-150674)
+- [CVE-2026-151154: FusionPBX主叫号码名命令注入漏洞](https://github.com/googlesky/CVE-2026-151154)
+- [CVE-2026-6290: Velociraptor跨组织query插件权限绕过](https://github.com/FAlhumaid/CVE-2026-6290)
+- [CVE-2026-6863: Velociraptor下载接口跨组织文件读取](https://github.com/FAlhumaid/CVE-2026-6863)
    
    
 ## <span id="head5"> 提权辅助相关</span>
