@@ -325,7 +325,7 @@
 - [CVE-2026-29013: libcoap OSCORE的越界读内存破坏漏洞](https://github.com/DoraYeh1519/cve-2026-29013-libcoap-oscore-repro)
 - [CVE-2026-71960: Cudy WR3000路由器MQTT命令注入漏洞](https://github.com/ShibbityShwab/cudy-wr3000v2-cve)
 - [CVE-2026-21385: Samsung KGSL对齐符号扩展越界GPU虚拟地址](https://github.com/zhanghangjie/CVE-2026-21385-CYL1)
-- [CVE-2026-99491: Android内核CVE-2026-99491漏洞利用插件](https://github.com/FatBrother1/hapt-99491) | [CVE-2026-99491-b: REDMI K90 Max wacom HID驱动的释放后使用漏洞](https://github.com/ChaYeWuu/prague-CVE-2026-99491) | [CVE-2026-99491-c: iQOO 12的内核UAF漏洞第三方适配利用](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port) | [CVE-2026-99491-d: realme GT8 Pro的内核UAF漏洞一键Root利用](https://github.com/miaocuijiaoo/CVE-2026-99491-Root) | [CVE-2026-99491-e: REDMI K90 wacom HID UAF 内核任意写漏洞](https://github.com/mingzun09/K90-CVE-2026-99491) | [CVE-2026-99491-f: iQOO 15内核UAF漏洞临时root工具](https://github.com/lyFit873/pd2505-oneroot) | [CVE-2026-99491-g: 三星Galaxy S25触控驱动释放后使用漏洞](https://github.com/imeiplus/s948_poc_draft-2026-99491) | [CVE-2026-99491-h: 红米 K50 Ultra 内核 UAF 本地漏洞](https://github.com/KrisTHL181/diting-temp-root)
+- [CVE-2026-99491: Android内核CVE-2026-99491漏洞利用插件](https://github.com/FatBrother1/hapt-99491) | [CVE-2026-99491-b: REDMI K90 Max wacom HID驱动的释放后使用漏洞](https://github.com/ChaYeWuu/prague-CVE-2026-99491) | [CVE-2026-99491-c: iQOO 12的内核UAF漏洞第三方适配利用](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port) | [CVE-2026-99491-d: realme GT8 Pro的内核UAF漏洞一键Root利用](https://github.com/miaocuijiaoo/CVE-2026-99491-Root) | [CVE-2026-99491-e: REDMI K90 wacom HID UAF 内核任意写漏洞](https://github.com/mingzun09/K90-CVE-2026-99491) | [CVE-2026-99491-f: iQOO 15内核UAF漏洞临时root工具](https://github.com/lyFit873/pd2505-oneroot) | [CVE-2026-99491-g: 三星Galaxy S25触控驱动释放后使用漏洞](https://github.com/imeiplus/s948_poc_draft-2026-99491) | [CVE-2026-99491-h: 红米 K50 Ultra 内核 UAF 本地漏洞](https://github.com/KrisTHL181/diting-temp-root) | [CVE-2026-99491-i: 荣耀手机的内核漏洞临时Root工具](https://github.com/LJ6776/HonorTempRoot)
 - [CVE-2026-113910: Apple LZBITMAP 解压内核内存泄露漏洞](https://github.com/ecc521/CVE-2026-113910)
 - [CVE-2026-112554: IOStorageFamily GPT 分区名越界读取漏洞](https://github.com/ecc521/CVE-2026-112554)
 - [CVE-2026-136411: BusyBox tftpd的绝对路径穿越任意文件读写漏洞](https://github.com/googlesky/CVE-2026-136411)
@@ -343,6 +343,7 @@
 - [CVE-2026-98432: Android内核TCP选项UAF释放后使用漏洞](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)
 - [CVE-2026-43503: Android内核skb_gro_receive权限提升漏洞](https://github.com/bluekachina2/Shark-CVE-2026-43503)
 - [CVE-2026-132412: iOS的decmpfs文件内容泄露漏洞](https://github.com/liyansum/probe10)
+- [CVE-2026-99235: vivo手机tracefs内核UAF漏洞利用](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)
 
 ## <span id="head4">Web APP</span>
 
@@ -1577,6 +1578,10 @@
 - [CVE-2026-83529: WordPress Front End Users未授权账户接管漏洞](https://github.com/im0xfay/CVE-2026-83529-FEU)
 - [CVE-2026-141123: NetScaler Console事件命令注入漏洞](https://github.com/dinosn/CVE-2026-141123)
 - [CVE-2026-135648: WP User Frontend插件未授权账户接管漏洞](https://github.com/Nxploited/CVE-2026-135648)
+- [CVE-2026-152762: XWiki ChildrenMacro参数注入RCE漏洞](https://github.com/googlesky/CVE-2026-152762)
+- [CVE-2026-127227: Keycloak身份代理登录流程认证绕过漏洞](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)
+- [CVE-2026-127507: Oracle XML DB预认证远程代码执行漏洞](https://github.com/Masriyan/CVE-2026-127507) | [CVE-2026-127507-b: Oracle XML DB预认证远程代码执行漏洞](https://github.com/ProbiusOfficial/CVE-2026-127507)
+- [CVE-2026-120523: UserPro插件未授权管理员账户接管漏洞](https://github.com/im0xfay/CVE-2026-120523)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1991,6 +1996,7 @@
 - [IIS2Bleed Radar：面向 iis2bleed (CVE-2026-145705) 与 NemesIIS (CVE-2026-142748) 的资产发现与风险排查桌面工具](https://github.com/Secragon/iis2bleed-radar)
 - [NemesIIS 与 iis2bleed 的 FortiGate IPS 检测特征签名及部署指南](https://github.com/Scorp10N/iis-fortigate-ips-signatures)
 - [CVE-2026-101892: LibreOffice ODF表单控件dlopen代码执行漏洞](https://github.com/sickwell/CVE-2026-101892)
+- [CVE-2026-84494: AppleAVD视频解码器固件命令注入漏洞](https://github.com/Rust505/CVE-2026-84494)
 
 
 
