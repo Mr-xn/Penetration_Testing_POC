@@ -3288,6 +3288,8 @@
 - [AboutSecurity](https://github.com/wgpsec/AboutSecurity)：渗透测试知识库，以 AI Agent 可执行的格式沉淀安全方法论
 - [pcx](https://github.com/B1a0k/pcx)：Docker 容器横向移动利用工具（EXP/PoC），仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器
 - [RSI-Intelligent-Security-Research-Agent](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent)：从传统漏洞挖掘走向递归自我改进的自主安全研究智能体架构，强调证据驱动、本地优先的黑盒安全研究方法论
+- [pushan](https://github.com/sefcom/pushan)：基于 angr 的虚拟化混淆二进制文件无痕反混淆工具，可从 VM 混淆的二进制中恢复 CFG 与类 C 伪代码（NDSS 2027 论文配套实现）
+- [HostFall](https://github.com/x86byte/HostFall)：针对 stock QEMU 10.2.1 的 VM 逃逸利用链，通过伪造 USBDevice.port 实现宿主机逃逸
 
 
 
