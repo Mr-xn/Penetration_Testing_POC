@@ -3297,6 +3297,7 @@
 - [RSI-Intelligent-Security-Research-Agent](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent)：从传统漏洞挖掘走向递归自我改进的自主安全研究智能体架构，强调证据驱动、本地优先的黑盒安全研究方法论
 - [pushan](https://github.com/sefcom/pushan)：基于 angr 的虚拟化混淆二进制文件无痕反混淆工具，可从 VM 混淆的二进制中恢复 CFG 与类 C 伪代码（NDSS 2027 论文配套实现）
 - [HostFall](https://github.com/x86byte/HostFall)：针对 stock QEMU 10.2.1 的 VM 逃逸利用链，通过伪造 USBDevice.port 实现宿主机逃逸
+- [VMPeel](https://github.com/swapgs64/VMPeel)：自动化 VMProtect（VMP）脱壳工具
 
 
 
