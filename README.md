@@ -3286,6 +3286,8 @@
 - [rea](https://github.com/morluto/rea)：一个借助 AI Agent 进行逆向工程的工具，可从应用行为分析一直深入到原生二进制文件。
 - [context1337](https://github.com/wgpsec/context1337)：渗透测试 skill/字典/EXP 检索与自动推荐工具，团队安全知识库
 - [AboutSecurity](https://github.com/wgpsec/AboutSecurity)：渗透测试知识库，以 AI Agent 可执行的格式沉淀安全方法论
+- [pcx](https://github.com/B1a0k/pcx)：Docker 容器横向移动利用工具（EXP/PoC），仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器
+- [RSI-Intelligent-Security-Research-Agent](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent)：从传统漏洞挖掘走向递归自我改进的自主安全研究智能体架构，强调证据驱动、本地优先的黑盒安全研究方法论
 
 
 
