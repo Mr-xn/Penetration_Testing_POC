@@ -345,6 +345,7 @@
 - [CVE-2026-132412: iOS的decmpfs文件内容泄露漏洞](https://github.com/liyansum/probe10)
 - [CVE-2026-99235: vivo手机tracefs内核UAF漏洞利用](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)
 - [CVE-2026-143204: Android内核CVE-2026-143204临时root利用工具](https://github.com/xplicit-dev/RebirthRoot)
+- [CVE-2026-145930: DirtyWrap Android提权漏洞](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)
 
 ## <span id="head4">Web APP</span>
 
@@ -1999,6 +2000,7 @@
 - [CVE-2026-101892: LibreOffice ODF表单控件dlopen代码执行漏洞](https://github.com/sickwell/CVE-2026-101892)
 - [CVE-2026-84494: AppleAVD视频解码器固件命令注入漏洞](https://github.com/Rust505/CVE-2026-84494)
 - [CVE-2026-149431: 思源笔记剪贴板JS注入远程代码执行漏洞](https://github.com/Fland0ru/CVE-2026-149431-Exploit)
+- [CVE-2026-113929: macOS syslogd UID伪造本地提权漏洞](https://github.com/leos733/CVE-2026-113929)
 
 
 
