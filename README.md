@@ -1717,7 +1717,7 @@
 - [【Linux提权】CVE-2026-136270: glibc OUTPUT_CHARSET 格式化字符串注入漏洞提权](https://github.com/Ssss4562/cve-2026-136270-poc) | [【Linux提权】CVE-2026-136270-b: glibc gettext输出字符集格式字符串注入漏洞提权](https://github.com/dexteon/CVE-2026-136270-poc)
 - [【Windows提权】CVE-2026-107007: UrBackup令牌恢复的权限标志绕过漏洞提权](https://github.com/M8seven/cve-2026-107007-urbackup-restore-token-permissions)
 - [【Linux提权】CVE-2026-145930: Linux kTLS页缓存损坏漏洞提权](https://github.com/davidwkr/CVE-2026-145930) | [【Linux提权】CVE-2026-145930-b: Linux kTLS Dirty Wrap页面缓存写漏洞提权](https://github.com/sweetpotatohack/CVE-2026-145930) | [【Linux提权】CVE-2026-145930-c: Linux内核kTLS只读文件页缓存污染漏洞提权](https://github.com/naeemarsalan/cve-2026-145930-dirtywrap-openshift)
-- [【Linux提权】CVE-2026-143204: Android内核TCP队列释放后利用漏洞提权](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android)
+- [【Linux提权】CVE-2026-143204: Android内核TCP队列释放后利用漏洞提权](https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android) | [【Linux提权】CVE-2026-143204-b: Android内核TCP套接字角色切换释放后使用漏洞提权](https://github.com/AwesomeHyper/CVE-2026-143204) | [【Linux提权】CVE-2026-143204-c: 玄戒O1 Android内核TCP角色切换释放后使用漏洞提权](https://github.com/ChaYeWuu/XRING-CVE-2026-143204)
 
   
 ## <span id="head6"> PC</span>
