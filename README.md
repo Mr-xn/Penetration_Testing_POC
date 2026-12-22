@@ -3331,6 +3331,8 @@
 - [pushan](https://github.com/sefcom/pushan)：基于 angr 的虚拟化混淆二进制文件无痕反混淆工具，可从 VM 混淆的二进制中恢复 CFG 与类 C 伪代码（NDSS 2027 论文配套实现）
 - [HostFall](https://github.com/x86byte/HostFall)：针对 stock QEMU 10.2.1 的 VM 逃逸利用链，通过伪造 USBDevice.port 实现宿主机逃逸
 - [VMPeel](https://github.com/swapgs64/VMPeel)：自动化 VMProtect（VMP）脱壳工具
+- [uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN)：macOS 本地提权利用工具，适用于从 OS X El Capitan (10.11) 到 macOS Golden Gate (27.0.1) 的所有版本
+- [CVE-2026-112445](https://github.com/Mas0nShi/CVE-2026-112445)：迄今为止最简单的 macOS 本地提权漏洞利用
 
 
 
