@@ -3371,6 +3371,7 @@
 - [VMPeel](https://github.com/swapgs64/VMPeel)：自动化 VMProtect（VMP）脱壳工具
 - [uscwoaPWN](https://github.com/therealcoiffeur/uscwoaPWN)：macOS 本地提权利用工具，适用于从 OS X El Capitan (10.11) 到 macOS Golden Gate (27.0.1) 的所有版本
 - [CVE-2026-112445](https://github.com/Mas0nShi/CVE-2026-112445)：迄今为止最简单的 macOS 本地提权漏洞利用
+- [muteki](https://github.com/FishCodeTech/muteki)：Project Muteki（無敵），开源的 AI 驱动攻防安全框架，用于自动化渗透测试
 
 
 
