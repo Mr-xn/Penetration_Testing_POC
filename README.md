@@ -326,7 +326,7 @@
 - [CVE-2026-29013: libcoap OSCORE的越界读内存破坏漏洞](https://github.com/DoraYeh1519/cve-2026-29013-libcoap-oscore-repro)
 - [CVE-2026-71960: Cudy WR3000路由器MQTT命令注入漏洞](https://github.com/ShibbityShwab/cudy-wr3000v2-cve)
 - [CVE-2026-21385: Samsung KGSL对齐符号扩展越界GPU虚拟地址](https://github.com/zhanghangjie/CVE-2026-21385-CYL1)
-- [CVE-2026-99491: Android内核CVE-2026-99491漏洞利用插件](https://github.com/FatBrother1/hapt-99491) | [CVE-2026-99491-b: REDMI K90 Max wacom HID驱动的释放后使用漏洞](https://github.com/ChaYeWuu/prague-CVE-2026-99491) | [CVE-2026-99491-c: iQOO 12的内核UAF漏洞第三方适配利用](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port) | [CVE-2026-99491-d: realme GT8 Pro的内核UAF漏洞一键Root利用](https://github.com/miaocuijiaoo/CVE-2026-99491-Root) | [CVE-2026-99491-e: REDMI K90 wacom HID UAF 内核任意写漏洞](https://github.com/mingzun09/K90-CVE-2026-99491) | [CVE-2026-99491-f: iQOO 15内核UAF漏洞临时root工具](https://github.com/lyFit873/pd2505-oneroot) | [CVE-2026-99491-g: 三星Galaxy S25触控驱动释放后使用漏洞](https://github.com/imeiplus/s948_poc_draft-2026-99491) | [CVE-2026-99491-h: 红米 K50 Ultra 内核 UAF 本地漏洞](https://github.com/KrisTHL181/diting-temp-root) | [CVE-2026-99491-i: 荣耀手机的内核漏洞临时Root工具](https://github.com/LJ6776/HonorTempRoot) | [CVE-2026-99491-j: vivo X100s的Wacom HID内核漏洞临时Root](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot) | [CVE-2026-99491-k: StepX Neo Wacom HID驱动漏洞临时root](https://github.com/cv-superding/stepx-neo-temp-root) | [CVE-2026-99491-l: 三星S24 Ultra Wacom HID UAF本地提权](https://github.com/mense/S24U-99491-RootTimer) | [CVE-2026-99491-m: vivo X100S Pro的Wacom HID内核UAF漏洞](https://github.com/lyu323/x100spro-pd2324j-one-tap-root) | [CVE-2026-99491-n: 荣耀平板X8a内核任意写漏洞的root利用](https://github.com/RXHrxh520/honor-pad-ndlw09-root) | [CVE-2026-99491-o: vivo X200 Pro的CVE-2026-99491内核漏洞利用](https://github.com/SuTeCH007/DirtyVivo)
+- [CVE-2026-99491: Android内核CVE-2026-99491漏洞利用插件](https://github.com/FatBrother1/hapt-99491) | [CVE-2026-99491-b: REDMI K90 Max wacom HID驱动的释放后使用漏洞](https://github.com/ChaYeWuu/prague-CVE-2026-99491) | [CVE-2026-99491-c: iQOO 12的内核UAF漏洞第三方适配利用](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port) | [CVE-2026-99491-d: realme GT8 Pro的内核UAF漏洞一键Root利用](https://github.com/miaocuijiaoo/CVE-2026-99491-Root) | [CVE-2026-99491-e: REDMI K90 wacom HID UAF 内核任意写漏洞](https://github.com/mingzun09/K90-CVE-2026-99491) | [CVE-2026-99491-f: iQOO 15内核UAF漏洞临时root工具](https://github.com/lyFit873/pd2505-oneroot) | [CVE-2026-99491-g: 三星Galaxy S25触控驱动释放后使用漏洞](https://github.com/imeiplus/s948_poc_draft-2026-99491) | [CVE-2026-99491-h: 红米 K50 Ultra 内核 UAF 本地漏洞](https://github.com/KrisTHL181/diting-temp-root) | [CVE-2026-99491-i: 荣耀手机的内核漏洞临时Root工具](https://github.com/LJ6776/HonorTempRoot) | [CVE-2026-99491-j: vivo X100s的Wacom HID内核漏洞临时Root](https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot) | [CVE-2026-99491-k: StepX Neo Wacom HID驱动漏洞临时root](https://github.com/cv-superding/stepx-neo-temp-root) | [CVE-2026-99491-l: 三星S24 Ultra Wacom HID UAF本地提权](https://github.com/mense/S24U-99491-RootTimer) | [CVE-2026-99491-m: vivo X100S Pro的Wacom HID内核UAF漏洞](https://github.com/lyu323/x100spro-pd2324j-one-tap-root) | [CVE-2026-99491-n: 荣耀平板X8a内核任意写漏洞的root利用](https://github.com/RXHrxh520/honor-pad-ndlw09-root) | [CVE-2026-99491-o: vivo X200 Pro的CVE-2026-99491内核漏洞利用](https://github.com/SuTeCH007/DirtyVivo) | [CVE-2026-99491-p: 小米 wacom HID 驱动释放后使用漏洞](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili)
 - [CVE-2026-113910: Apple LZBITMAP 解压内核内存泄露漏洞](https://github.com/ecc521/CVE-2026-113910)
 - [CVE-2026-112554: IOStorageFamily GPT 分区名越界读取漏洞](https://github.com/ecc521/CVE-2026-112554)
 - [CVE-2026-136411: BusyBox tftpd的绝对路径穿越任意文件读写漏洞](https://github.com/googlesky/CVE-2026-136411)
@@ -360,6 +360,8 @@
 - [CVE-2026-98937: Android perf调用链的内核地址泄露漏洞](https://github.com/AwesomeHyper/CVE-2026-98937)
 - [CVE-2026-146299: Android perf过滤器的内核符号地址泄露漏洞](https://github.com/AwesomeHyper/CVE-2026-146299)
 - [CVE-2026-25302: 三星Fold 6的toolsfv签名信任绕过漏洞](https://github.com/plomens/fold6-toolsfv-unlock)
+- [CVE-2026-64556: Linux perf remove_on_exec 事件组双重链入漏洞](https://github.com/AwesomeHyper/CVE-2026-64556)
+- [CVE-2026-53362: OnePlus IPv6 分片堆越界写漏洞](https://github.com/AwesomeHyper/CVE-2026-53362)
 
 ## <span id="head4">Web APP</span>
 
@@ -1691,6 +1693,9 @@
 - [CVE-2026-149118: Apache ActiveMQ WebSocket未授权远程代码执行漏洞](https://github.com/Christbowel/CVE-2026-149118-POC)
 - [CVE-2026-160697: Leed插件安装未授权远程代码执行漏洞](https://github.com/googlesky/CVE-2026-160697)
 - [CVE-2026-160414: OpenSign联系人默认密码账户接管漏洞](https://github.com/Christbowel/CVE-2026-160414-POC)
+- [CVE-2026-124499: Feng Office 翻译键 PHP 代码注入漏洞](https://github.com/Marsh232/CVE-2026-124499)
+- [CVE-2026-124500: Feng Office 文档图片 SSRF 任意文件读取漏洞](https://github.com/Marsh232/CVE-2026-124500)
+- [CVE-2026-159153: Platypush 未授权路径遍历远程代码执行漏洞](https://github.com/Keller-EC/CVE-2026-159153)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1834,6 +1839,9 @@
 - [【Linux提权】CVE-2026-146294: Linux 内核 perf remove_on_exec UAF 漏洞提权](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF)
 - [【Linux提权】CVE-2026-80778: Android内核futex跨mm释放后利用漏洞提权](https://github.com/AwesomeHyper/CVE-2026-80778)
 - [【Linux提权】CVE-2026-89746: Android内核tracefs同名触发器UAF漏洞提权](https://github.com/AwesomeHyper/CVE-2026-89746)
+- [【Linux提权】CVE-2025-32463: sudo chroot 策略顺序绕过漏洞提权](https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup)
+- [【Linux提权】CVE-2026-143568: Linux 内核文件映射页表越界写漏洞提权](https://github.com/xaocx-poc/le_grind_CVE-2026-143568)
+- [【Linux提权】CVE-2026-46227: Linux SCTP genradix 越界访问漏洞提权](https://github.com/xaocx-poc/le_grind_CVE-2026-46227)
 
   
 ## <span id="head6"> PC</span>
@@ -2134,7 +2142,8 @@
 - [CVE-2026-127584: Oracle VirtualBox堆越界写入漏洞](https://github.com/gatekeeperrr/CVE-2026-127584)
 - [CVE-2026-132519: Safari WebKit JIT通道混淆任意读写漏洞](https://github.com/0xbadbeeef/Safari-27.2.1-arw)
 - [CVE-2026-145420: libcryptex_core越界读写内存破坏漏洞](https://github.com/SpyGdev/CVE-2026-145420)
-- [CVE-2026-160591: Vim modeline键码注入命令执行漏洞](https://github.com/evenomn/CVE-2026-160591) | [CVE-2026-160591-b: Vim modeline键码注入命令执行漏洞](https://github.com/rockmelodies/vim-modeline-rce-poc) | [CVE-2026-160591-c: Vim modeline键码注入命令执行漏洞](https://github.com/YuzuSa1t/CVE-2026-160591-vim)
+- [CVE-2026-160591: Vim modeline键码注入命令执行漏洞](https://github.com/evenomn/CVE-2026-160591) | [CVE-2026-160591-b: Vim modeline键码注入命令执行漏洞](https://github.com/rockmelodies/vim-modeline-rce-poc) | [CVE-2026-160591-c: Vim modeline键码注入命令执行漏洞](https://github.com/YuzuSa1t/CVE-2026-160591-vim) | [CVE-2026-160591-d: Vim 文件处理命令注入漏洞](https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC) | [CVE-2026-160591-e: Vim 命令注入漏洞](https://github.com/ashrafzaryouh/CVE-2026-160591)
+- [CVE-2026-153129: Chrome V8 Maglev 类型混淆漏洞](https://github.com/xaocx-poc/le_grind_CVE-2026-153129)
 
 
 
