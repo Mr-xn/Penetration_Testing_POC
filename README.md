@@ -1671,7 +1671,7 @@
 - [CVE-2026-145717: F5 BIG-IP APM VDI接口Tcl注入漏洞](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717) | [CVE-2026-145717-b: F5 BIG-IP APM未授权远程代码执行漏洞](https://github.com/ashrafzaryouh/CVE-2026-145717)
 - [CVE-2026-142621: Grafana SQL表达式竞态内存损坏漏洞](https://github.com/Christbowel/CVE-2026-142621-POC)
 - [CVE-2026-15409: SonicWall SMA1000 SSRF到远程代码执行漏洞](https://github.com/Keller-EC/CVE-2026-15409)
-- [CVE-2026-159417: Convex Auth手机登录提供方账户接管漏洞](https://github.com/googlesky/CVE-2026-159417)
+- [CVE-2026-159417: Convex Auth手机登录提供方账户接管漏洞](https://github.com/googlesky/CVE-2026-159417) | [CVE-2026-159417-b: Convex Auth 手机登录参数混淆账户接管漏洞](https://github.com/jennofrie/CVE-2026-159417)
 - [CVE-2026-159278: PlaywrightCapture新窗口本地文件读取漏洞](https://github.com/googlesky/CVE-2026-159278)
 - [CVE-2026-159580: Argo CD应用集SCM白名单绕过密钥外泄漏洞](https://github.com/googlesky/CVE-2026-159580)
 - [CVE-2026-159640: Dokploy补丁文件路径命令注入漏洞](https://github.com/googlesky/CVE-2026-159640)
@@ -1703,6 +1703,24 @@
 - [CVE-2026-84255: WordPress PrivateContent未授权账号接管漏洞](https://github.com/Mushr00w/CVE-2026-84255) | [CVE-2026-84255-b: WordPress PrivateContent未授权账号接管漏洞](https://github.com/dan-codeScript/CVE-2026-84255)
 - [CVE-2026-161211: nu.validator校验服务的Schematron代码注入漏洞](https://github.com/googlesky/CVE-2026-161211)
 - [CVE-2026-154827: Monoscope的未授权SQL注入漏洞](https://github.com/Keller-EC/CVE-2026-154827)
+- [CVE-2026-159421: Convex Auth 验证码暴力破解账户接管漏洞](https://github.com/jennofrie/CVE-2026-159421)
+- [CVE-2026-160219: ScadaBR 数据源测试接口SSRF漏洞](https://github.com/jennofrie/CVE-2026-160219)
+- [CVE-2026-160237: PwnDrop WebDAV绕过授权截断文件漏洞](https://github.com/jennofrie/CVE-2026-160237)
+- [CVE-2026-160446: L-Shop Robokassa支付回调伪造漏洞](https://github.com/jennofrie/CVE-2026-160446)
+- [CVE-2026-160551: SadFile islogin重定向后继续执行认证绕过漏洞](https://github.com/jennofrie/CVE-2026-160551)
+- [CVE-2026-160552: canSnippet 标签参数SQL注入漏洞](https://github.com/jennofrie/CVE-2026-160552)
+- [CVE-2026-160553: Gossa 隐藏文件保护绕过任意文件读取漏洞](https://github.com/jennofrie/CVE-2026-160553)
+- [CVE-2026-160554: ZanborPanel 支付回调参数SQL注入漏洞](https://github.com/jennofrie/CVE-2026-160554)
+- [CVE-2026-160555: brook-web 端口接口未授权命令注入漏洞](https://github.com/jennofrie/CVE-2026-160555)
+- [CVE-2026-161355: Tunarr 媒体源URI重绑定令牌泄露漏洞](https://github.com/googlesky/CVE-2026-161355)
+- [CVE-2026-159420: Convex Auth 邮件验证码限流绕过账户接管漏洞](https://github.com/jennofrie/CVE-2026-159420)
+- [CVE-2026-160445: Mouthful OAuth实例密码登录认证绕过漏洞](https://github.com/jennofrie/CVE-2026-160445)
+- [CVE-2026-160556: omxremote 删除接口路径遍历任意文件删除漏洞](https://github.com/jennofrie/CVE-2026-160556)
+- [CVE-2026-160557: PyScada 变量属性写入缺失授权漏洞](https://github.com/jennofrie/CVE-2026-160557)
+- [CVE-2026-160558: OSHMI proxy.php文件协议绕过本地文件读取漏洞](https://github.com/jennofrie/CVE-2026-160558)
+- [CVE-2026-160559: OSHMI 标签查询参数SQL注入漏洞](https://github.com/jennofrie/CVE-2026-160559)
+- [CVE-2026-160560: iot-master 密码重置接口缺失授权管理员接管漏洞](https://github.com/jennofrie/CVE-2026-160560)
+- [CVE-2026-160561: iot-master 未授权任意文件上传漏洞](https://github.com/jennofrie/CVE-2026-160561)
    
    
 ## <span id="head5"> 提权辅助相关</span>
@@ -1849,6 +1867,7 @@
 - [【Linux提权】CVE-2025-32463: sudo chroot 策略顺序绕过漏洞提权](https://github.com/exploitcartel/top-of-the-stairs-sudo-chroot-privesc-writeup)
 - [【Linux提权】CVE-2026-143568: Linux 内核文件映射页表越界写漏洞提权](https://github.com/xaocx-poc/le_grind_CVE-2026-143568)
 - [【Linux提权】CVE-2026-46227: Linux SCTP genradix 越界访问漏洞提权](https://github.com/xaocx-poc/le_grind_CVE-2026-46227)
+- [【Windows提权】CVE-2026-18768: Beckhoff TcRouter驱动任意物理内存映射漏洞提权](https://github.com/sethshultz/tcrouter-cve-2026-18768-analysis)
 
   
 ## <span id="head6"> PC</span>
