@@ -1366,3 +1366,5 @@
 - [CVE-2026-161950: Twenty的注册认证绕过漏洞](https://github.com/googlesky/CVE-2026-161950)
 - [CVE-2026-152654: SonicWall SMA1000管理API的认证绕过漏洞](https://github.com/Keller-EC/NullConsole)
 - [CVE-2026-20305: Cisco Web接口的认证后命令执行漏洞](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell)
+- [CVE-2027-21409: CyberPanel的OS命令注入漏洞](https://github.com/ashrafzaryouh/CVE-2027-21409)
+- [CVE-2026-135274: 多款企业组件的RCE漏洞利用与复现集合](https://github.com/exploitintel/eip-pocs-and-cves-2027)

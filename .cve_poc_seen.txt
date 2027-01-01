@@ -1932,3 +1932,7 @@ https://github.com/captainai-labs/cve-2026-136270
 https://github.com/keller-ec/nullconsole
 https://github.com/hosun-hwang/cve-2026-149139
 https://github.com/mister-utka/cve-2026-20305-poc-reverse-shell
+https://github.com/jennofrie/cve-2027-26554
+https://github.com/ashrafzaryouh/cve-2027-21409
+https://github.com/exploitintel/eip-pocs-and-cves-2027
+https://github.com/math-fournity/tpm-2027-reality-check
