@@ -5,6 +5,10 @@ on:
     - cron: '30 */6 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: content-update
+  cancel-in-progress: false
+
 jobs:
   update-cve-poc:
     runs-on: ubuntu-24.04
@@ -39,7 +43,7 @@ jobs:
           fi
           git config --global user.name "${{ github.repository_owner }}"
           git config --global user.email "${{ github.repository_owner }}@users.noreply.github.com"
-          git add README.md .cve_poc_seen.txt
+          git add README.md IOT.md WEB.md PRIVESC.md PC.md archive index.json .cve_poc_seen.txt
           git commit -F .commit_titles.txt
           git pull --rebase --quiet
           git push --quiet
