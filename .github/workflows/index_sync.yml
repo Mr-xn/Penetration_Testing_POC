@@ -12,6 +12,7 @@ on:
       - 'TOOLS.md'
       - 'BOOKS.md'
       - 'books/**'
+      - 'archive/**'
       - 'scripts/readme_lib.py'
   workflow_dispatch:
 

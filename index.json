@@ -4,32 +4,38 @@
     "iot": {
       "file": "IOT.md",
       "title": "IOT Device&Mobile Phone",
-      "count": 474
+      "count": 474,
+      "archives": []
     },
     "web": {
       "file": "WEB.md",
       "title": "Web APP",
-      "count": 1671
+      "count": 1671,
+      "archives": []
     },
     "privesc": {
       "file": "PRIVESC.md",
       "title": "提权辅助相关",
-      "count": 274
+      "count": 274,
+      "archives": []
     },
     "pc": {
       "file": "PC.md",
       "title": "PC",
-      "count": 266
+      "count": 266,
+      "archives": []
     },
     "tools": {
       "file": "TOOLS.md",
       "title": "tools-小工具集合",
-      "count": 1401
+      "count": 1401,
+      "archives": []
     },
     "books": {
       "file": "BOOKS.md",
       "title": "文章/书籍/教程相关",
-      "count": 865
+      "count": 865,
+      "archives": []
     }
   },
   "unlisted_books_files": [

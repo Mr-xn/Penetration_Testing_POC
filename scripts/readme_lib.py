@@ -14,6 +14,12 @@ INDEX_PATH = os.path.join(ROOT, "index.json")
 
 # 单个文件的体积上限，GitHub 渲染上限为 512000 字节，这里留出余量
 MAX_FILE_BYTES = 480_000
+# 章节文件超过 ROLL_TRIGGER_BYTES 时，把最旧的条目滚动归档到 archive/，直到不超过 ROLL_TARGET_BYTES
+ROLL_TRIGGER_BYTES = 300_000
+ROLL_TARGET_BYTES = 200_000
+ARCHIVE_DIR = "archive"
+ARCHIVE_MARKER = "> 历史归档："
+HEADER_LINES = 3  # 标题、空行、返回首页提示
 
 SECTIONS = {
     "iot": {"file": "IOT.md", "title": "IOT Device&Mobile Phone"},
@@ -41,8 +47,10 @@ def read_lines(key):
 
 def read_all_text():
     """返回 README 与全部章节文件的拼接文本，用于去重。"""
+    names = ["README.md"] + [s["file"] for s in SECTIONS.values()]
+    names += [f"{ARCHIVE_DIR}/{f}" for k in SECTIONS for f in archive_files(k)]
     parts = []
-    for name in ["README.md"] + [s["file"] for s in SECTIONS.values()]:
+    for name in names:
         path = os.path.join(ROOT, name)
         if os.path.exists(path):
             with open(path, "r", encoding="utf-8") as f:
@@ -58,13 +66,57 @@ def append_entries(lines, entries):
     lines[pos:pos] = entries
 
 
+def _size(lines):
+    return len(("\n".join(lines) + "\n").encode("utf-8"))
+
+
+def archive_files(key):
+    """返回章节已有的归档文件名列表（按编号排序）。"""
+    prefix = SECTIONS[key]["file"][:-3]
+    d = os.path.join(ROOT, ARCHIVE_DIR)
+    if not os.path.isdir(d):
+        return []
+    return sorted(f for f in os.listdir(d)
+                  if f.startswith(prefix + "-") and f.endswith(".md"))
+
+
+def _roll_archive(key, lines):
+    """把章节最旧的条目移入新的归档文件，返回精简后的 lines。"""
+    info = SECTIONS[key]
+    head = [l for l in lines[:HEADER_LINES + 3] if l.startswith(ARCHIVE_MARKER)]
+    body = [l for l in lines if not l.startswith(ARCHIVE_MARKER)]
+    header, rest = body[:HEADER_LINES], body[HEADER_LINES:]
+    while rest and rest[0].strip() == "":
+        rest.pop(0)
+
+    moved = []
+    while rest and _size(header + rest) > ROLL_TARGET_BYTES:
+        moved.append(rest.pop(0))
+    if not moved:
+        return lines
+
+    old = archive_files(key)
+    n = len(old) + 1
+    name = f"{info['file'][:-3]}-{n:03d}.md"
+    os.makedirs(os.path.join(ROOT, ARCHIVE_DIR), exist_ok=True)
+    title = f"## {info['title']} 归档 {n:03d}"
+    note = f"> [返回首页](../README.md)　|　当前内容见 [{info['file']}](../{info['file']})　|　全部资料索引见 [index.json](../index.json)"
+    with open(os.path.join(ROOT, ARCHIVE_DIR, name), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join([title, "", note, ""] + [m.replace("](./", "](../") for m in moved]) + "\n")
+
+    links = " ".join(f"[{f[:-3]}](./{ARCHIVE_DIR}/{f})" for f in old + [name])
+    print(f"Archived {len(moved)} lines from {info['file']} to {ARCHIVE_DIR}/{name}")
+    return header + [ARCHIVE_MARKER + links, ""] + rest
+
+
 def write_section(key, lines):
-    """写回章节文件；超过体积上限时拒绝写入，避免再次被 GitHub 截断。"""
-    data = ("\n".join(lines) + "\n").encode("utf-8")
+    """写回章节文件；过大时先滚动归档，仍超过硬上限则拒绝写入。"""
     name = SECTIONS[key]["file"]
+    if _size(lines) > ROLL_TRIGGER_BYTES:
+        lines = _roll_archive(key, lines)
+    data = ("\n".join(lines) + "\n").encode("utf-8")
     if len(data) > MAX_FILE_BYTES:
-        sys.exit(f"Error: {name} would be {len(data)} bytes (limit {MAX_FILE_BYTES}); "
-                 f"split this section before adding more entries.")
+        sys.exit(f"Error: {name} would be {len(data)} bytes (limit {MAX_FILE_BYTES}).")
     with open(section_path(key), "wb") as f:
         f.write(data)
 
@@ -73,18 +125,20 @@ def _clean(text):
     return _TAG_RE.sub("", text).strip()
 
 
-def _parse_file(key):
+def _parse_file(key, rel=None):
     info = SECTIONS[key]
+    rel = rel or info["file"]
+    base = os.path.dirname(rel)
     heading = info["title"]
     entries = []
-    with open(section_path(key), "r", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, rel), "r", encoding="utf-8") as f:
         for lineno, line in enumerate(f.read().splitlines(), 1):
             m = _HEADING_RE.match(line)
             if m:
                 if len(m.group(1)) >= 3:
                     heading = _clean(m.group(2)) or heading
                 continue
-            if not line.startswith(("- ", "* ")):
+            if line.startswith(ARCHIVE_MARKER) or not line.startswith(("- ", "* ")):
                 continue
             for title, target in _LINK_RE.findall(line):
                 target = target.strip()
@@ -94,7 +148,7 @@ def _parse_file(key):
                     "url": target if external else unquote(target),
                     "type": "external" if external else "local",
                     "section": key,
-                    "file": info["file"],
+                    "file": rel,
                     "heading": heading,
                     "line": lineno,
                 }
@@ -103,7 +157,9 @@ def _parse_file(key):
                     entry["cves"] = cves
                 if not external:
                     path = entry["url"].split("#", 1)[0]
-                    entry["exists"] = os.path.exists(os.path.join(ROOT, path))
+                    entry["exists"] = os.path.exists(os.path.join(ROOT, base, path))
+                    if base:
+                        entry["url"] = os.path.normpath(os.path.join(base, entry["url"]))
                 entries.append(entry)
     return entries
 
@@ -113,8 +169,12 @@ def build_index():
     summary = {}
     for key, info in SECTIONS.items():
         found = _parse_file(key)
+        archives = archive_files(key)
+        for f in archives:
+            found += _parse_file(key, f"{ARCHIVE_DIR}/{f}")
         entries.extend(found)
-        summary[key] = {"file": info["file"], "title": info["title"], "count": len(found)}
+        summary[key] = {"file": info["file"], "title": info["title"], "count": len(found),
+                        "archives": [f"{ARCHIVE_DIR}/{f}" for f in archives]}
 
     linked = {e["url"].split("#", 1)[0].rstrip("/") for e in entries if e["type"] == "local"}
     books_dir = os.path.join(ROOT, "books")

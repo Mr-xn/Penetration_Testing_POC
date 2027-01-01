@@ -39,7 +39,7 @@ jobs:
           fi
           git config --global user.name "${{ github.repository_owner }}"
           git config --global user.email "${{ github.repository_owner }}@users.noreply.github.com"
-          git add IOT.md WEB.md PRIVESC.md PC.md index.json .cve_poc_seen.txt
+          git add IOT.md WEB.md PRIVESC.md PC.md archive index.json .cve_poc_seen.txt
           git commit -F .commit_titles.txt
           git pull --rebase --quiet
           git push --quiet
