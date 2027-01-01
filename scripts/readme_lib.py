@@ -34,15 +34,30 @@ _LINK_RE = re.compile(r'\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^()]*\))+)\)
 _CVE_RE = re.compile(r'CVE-\d{4}-\d{4,}', re.I)
 _HEADING_RE = re.compile(r'^(#{1,6})\s+(?:<span[^>]*>)?\s*(.*?)\s*(?:</span>)?\s*$')
 _TAG_RE = re.compile(r'</?[a-z][^>]*>')
+# 匹配相对链接开头（排除带协议、页内锚点和根路径的链接）
+_RELATIVE_RE = re.compile(r'\]\((?![a-zA-Z][a-zA-Z0-9+.-]*:|#|/)(?:\./)?')
 
 
 def section_path(key):
     return os.path.join(ROOT, SECTIONS[key]["file"])
 
 
+def read_file(rel):
+    """按 \n 分行；不用 splitlines()，它会把 U+0085、U+2028 等字符也当作换行。"""
+    with open(os.path.join(ROOT, rel), "r", encoding="utf-8") as f:
+        return f.read().removesuffix("\n").split("\n")
+
+
+def write_file(rel, lines):
+    data = ("\n".join(lines) + "\n").encode("utf-8")
+    if len(data) > MAX_FILE_BYTES:
+        sys.exit(f"Error: {rel} would be {len(data)} bytes (limit {MAX_FILE_BYTES}).")
+    with open(os.path.join(ROOT, rel), "wb") as f:
+        f.write(data)
+
+
 def read_lines(key):
-    with open(section_path(key), "r", encoding="utf-8") as f:
-        return f.read().splitlines()
+    return read_file(SECTIONS[key]["file"])
 
 
 def read_all_text():
@@ -80,6 +95,11 @@ def archive_files(key):
                   if f.startswith(prefix + "-") and f.endswith(".md"))
 
 
+def _to_archive_links(line):
+    """归档文件位于子目录，相对链接需要加上 ../ 前缀。"""
+    return _RELATIVE_RE.sub("](../", line)
+
+
 def _roll_archive(key, lines):
     """把章节最旧的条目移入新的归档文件，返回精简后的 lines。"""
     info = SECTIONS[key]
@@ -102,7 +122,7 @@ def _roll_archive(key, lines):
     title = f"## {info['title']} 归档 {n:03d}"
     note = f"> [返回首页](../README.md)　|　当前内容见 [{info['file']}](../{info['file']})　|　全部资料索引见 [index.json](../index.json)"
     with open(os.path.join(ROOT, ARCHIVE_DIR, name), "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join([title, "", note, ""] + [m.replace("](./", "](../") for m in moved]) + "\n")
+        f.write("\n".join([title, "", note, ""] + [_to_archive_links(m) for m in moved]) + "\n")
 
     links = " ".join(f"[{f[:-3]}](./{ARCHIVE_DIR}/{f})" for f in old + [name])
     print(f"Archived {len(moved)} lines from {info['file']} to {ARCHIVE_DIR}/{name}")
@@ -114,11 +134,7 @@ def write_section(key, lines):
     name = SECTIONS[key]["file"]
     if _size(lines) > ROLL_TRIGGER_BYTES:
         lines = _roll_archive(key, lines)
-    data = ("\n".join(lines) + "\n").encode("utf-8")
-    if len(data) > MAX_FILE_BYTES:
-        sys.exit(f"Error: {name} would be {len(data)} bytes (limit {MAX_FILE_BYTES}).")
-    with open(section_path(key), "wb") as f:
-        f.write(data)
+    write_file(name, lines)
 
 
 def _clean(text):
@@ -131,36 +147,34 @@ def _parse_file(key, rel=None):
     base = os.path.dirname(rel)
     heading = info["title"]
     entries = []
-    with open(os.path.join(ROOT, rel), "r", encoding="utf-8") as f:
-        for lineno, line in enumerate(f.read().splitlines(), 1):
-            m = _HEADING_RE.match(line)
-            if m:
-                if len(m.group(1)) >= 3:
-                    heading = _clean(m.group(2)) or heading
-                continue
-            if line.startswith(ARCHIVE_MARKER) or not line.startswith(("- ", "* ")):
-                continue
-            for title, target in _LINK_RE.findall(line):
-                target = target.strip()
-                external = target.lower().startswith(("http://", "https://"))
-                entry = {
-                    "title": _clean(title),
-                    "url": target if external else unquote(target),
-                    "type": "external" if external else "local",
-                    "section": key,
-                    "file": rel,
-                    "heading": heading,
-                    "line": lineno,
-                }
-                cves = sorted({c.upper() for c in _CVE_RE.findall(title)})
-                if cves:
-                    entry["cves"] = cves
-                if not external:
-                    path = entry["url"].split("#", 1)[0]
-                    entry["exists"] = os.path.exists(os.path.join(ROOT, base, path))
-                    if base:
-                        entry["url"] = os.path.normpath(os.path.join(base, entry["url"]))
-                entries.append(entry)
+    for line in read_file(rel):
+        m = _HEADING_RE.match(line)
+        if m:
+            if len(m.group(1)) >= 3:
+                heading = _clean(m.group(2)) or heading
+            continue
+        if line.startswith(">"):  # 导航与归档链接
+            continue
+        for title, target in _LINK_RE.findall(line):
+            target = target.strip()
+            external = target.lower().startswith(("http://", "https://"))
+            entry = {
+                "title": _clean(title),
+                "url": target if external else unquote(target),
+                "type": "external" if external else "local",
+                "section": key,
+                "file": rel,
+                "heading": heading,
+            }
+            cves = sorted({c.upper() for c in _CVE_RE.findall(title)})
+            if cves:
+                entry["cves"] = cves
+            if not external:
+                path = entry["url"].split("#", 1)[0]
+                entry["exists"] = os.path.exists(os.path.join(ROOT, base, path))
+                if base:
+                    entry["url"] = "./" + os.path.normpath(os.path.join(base, entry["url"]))
+            entries.append(entry)
     return entries
 
 

@@ -163,8 +163,18 @@ def build_title(label, vuln_type, platform, desc):
     return f"{label}: {desc}"
 
 
+def cve_suffix(n):
+    """n=1 -> b, 25 -> z, 26 -> aa, 27 -> ab ..."""
+    suffix = ""
+    n += 1
+    while n:
+        n, r = divmod(n - 1, 26)
+        suffix = chr(ord("a") + r) + suffix
+    return suffix
+
+
 def make_link(cve, n, entry):
-    label = cve if n == 0 else f"{cve}-{chr(ord('a') + n)}"
+    label = cve if n == 0 else f"{cve}-{cve_suffix(n)}"
     title = build_title(label, entry["vuln_type"], entry["platform"], entry["title"])
     return f"[{title}]({entry['url']})"
 
@@ -344,13 +354,12 @@ def update_readme():
                 f.write(f"chore: 记录 {len(new_seen)} 个已审核仓库 [skip ci]\n\nCo-authored-by: {BOT_COAUTHOR}\n")
         return
 
-    section_lines = {}
+    files = {}
 
-    def lines_of(vuln_type):
-        key = VULN_TYPE_SECTIONS[vuln_type]
-        if key not in section_lines:
-            section_lines[key] = readme_lib.read_lines(key)
-        return section_lines[key]
+    def lines_of(rel):
+        if rel not in files:
+            files[rel] = readme_lib.read_file(rel)
+        return files[rel]
 
     groups = {}
     for entry in accepted:
@@ -361,9 +370,16 @@ def update_readme():
 
     new_by_type = {}
     for cve, group in groups.items():
-        lines = lines_of(group["vuln_type"])
-        idx = find_cve_line(lines, cve)
+        key = VULN_TYPE_SECTIONS[group["vuln_type"]]
+        # 先查当前章节文件，再查归档（新的在前），避免同一 CVE 重复起行
+        candidates = [readme_lib.SECTIONS[key]["file"]]
+        candidates += [f"{readme_lib.ARCHIVE_DIR}/{f}" for f in reversed(readme_lib.archive_files(key))]
+        for rel in candidates:
+            idx = find_cve_line(lines_of(rel), cve)
+            if idx != -1:
+                break
         if idx != -1:
+            lines = lines_of(rel)
             n = len(re.findall(rf'\[[^\]]*{re.escape(cve)}(?=[\]:\-\s/])', lines[idx]))
             links = []
             for entry in group["entries"]:
@@ -375,10 +391,16 @@ def update_readme():
             new_by_type.setdefault(group["vuln_type"], []).append("- " + " | ".join(links))
 
     for vuln_type, entries in new_by_type.items():
-        readme_lib.append_entries(lines_of(vuln_type), entries)
+        key = VULN_TYPE_SECTIONS[vuln_type]
+        readme_lib.append_entries(lines_of(readme_lib.SECTIONS[key]["file"]), entries)
 
-    for key, lines in section_lines.items():
-        readme_lib.write_section(key, lines)
+    # 归档文件原样写回；章节主文件经 write_section 处理滚动归档
+    main_files = {v["file"]: k for k, v in readme_lib.SECTIONS.items()}
+    for rel, lines in sorted(files.items(), key=lambda kv: kv[0] in main_files):
+        if rel in main_files:
+            readme_lib.write_section(main_files[rel], lines)
+        else:
+            readme_lib.write_file(rel, lines)
     total = readme_lib.update_index()
     print(f"index.json updated: {total} entries.")
 

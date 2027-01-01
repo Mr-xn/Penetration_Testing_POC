@@ -16,6 +16,10 @@ on:
       - 'scripts/readme_lib.py'
   workflow_dispatch:
 
+concurrency:
+  group: content-update
+  cancel-in-progress: false
+
 jobs:
   sync-index:
     runs-on: ubuntu-latest

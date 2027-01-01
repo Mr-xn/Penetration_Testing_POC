@@ -5,6 +5,10 @@ on:
     - cron: '0 */3 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: content-update
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
@@ -44,5 +48,9 @@ jobs:
             echo "docs: auto update RSS [skip ci]" > .commit_titles.txt
           fi
 
-          git diff --quiet && git diff --staged --quiet || (git commit -F .commit_titles.txt && git push)
+          if ! git diff --staged --quiet; then
+            git commit -F .commit_titles.txt
+            git pull --rebase --quiet
+            git push --quiet
+          fi
           rm -f .commit_titles.txt
