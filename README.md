@@ -4,6 +4,8 @@
 
 **请注意所有工具是否有后门或者其他异常行为，建议均在虚拟环境操作。**
 
+> 🔍 **[完整搜索：在线检索全部资料](https://pages.mrxn.net/Penetration_Testing_POC/)**
+
 - [Penetration_Testing_POC](#head1)
 - [请善用搜索[`Ctrl+F`]查找](#head2)
 - [IOT Device&Mobile Phone](#head3)
