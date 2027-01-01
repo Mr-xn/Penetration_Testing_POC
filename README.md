@@ -18,7 +18,7 @@
 
 <!-- AUTO:START -->
 
-> 以下内容由 `scripts/readme_lib.py` 自动生成，请勿手动修改。共收录 4955 条资料，全量搜索请访问 [在线检索站点](https://mr-xn.github.io/Penetration_Testing_POC/)。
+> 以下内容由 `scripts/readme_lib.py` 自动生成，请勿手动修改。共收录 4955 条资料，全量搜索请访问 [在线检索站点](https://pages.mrxn.net/Penetration_Testing_POC/)。
 
 ## <span id="head3"> IOT Device&Mobile Phone</span>
 

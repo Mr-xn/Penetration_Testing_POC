@@ -28,10 +28,12 @@ class SiteEscapingTest(unittest.TestCase):
             out = os.path.join(tmp, "site")
             with mock.patch.object(readme_lib, "INDEX_PATH", index):
                 build_site.build(out)
-            with open(os.path.join(out, "s", "web-1.html"), encoding="utf-8") as f:
-                page = f.read()
-        self.assertNotIn("<script>alert", page)
-        self.assertNotIn('"><b>', page)
+            for name in ("index.html", os.path.join("s", "web-1.html")):
+                with open(os.path.join(out, name), encoding="utf-8") as f:
+                    page = f.read()
+                self.assertIn("&lt;script&gt;alert", page)
+                self.assertNotIn("<script>alert", page)
+                self.assertNotIn('"><b>', page)
 
 
 if __name__ == "__main__":
