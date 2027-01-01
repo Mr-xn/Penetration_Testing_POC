@@ -3,9 +3,11 @@ import os
 import re
 import requests # 引入 requests 库来处理网络请求
 
+import readme_lib
+
 # ================= 配置区域 =================
 RSS_URL = "https://mrxn.net/rss.php"
-README_PATH = "README.md"
+SECTION_KEY = "web"  # 追加到 WEB.md
 COMMIT_MSG_FILE = ".commit_titles.txt"
 MAX_TITLES_IN_MSG = 5
 
@@ -21,8 +23,6 @@ WEB_KEYWORDS = [
     '目录遍历', '目录穿越', 'xxe', 'bypass', 'auth', '漏洞'
 ]
 
-START_MARKER_REGEX = r'id="head4">Web APP</span>' 
-END_MARKER_REGEX = r'id="head5">'                 
 # ===========================================
 
 def fetch_rss_entries():
@@ -67,33 +67,11 @@ def get_existing_urls(content_lines):
     return urls
 
 def update_readme():
-    if not os.path.exists(README_PATH):
-        print(f"Error: {README_PATH} not found.")
-        return
+    lines = readme_lib.read_lines(SECTION_KEY)
 
-    with open(README_PATH, 'r', encoding='utf-8') as f:
-        content = f.read()
-    
-    lines = content.splitlines()
-    
-    # 1. 定位区块
-    start_index = -1
-    end_index = -1
-    
-    for i, line in enumerate(lines):
-        if re.search(START_MARKER_REGEX, line):
-            start_index = i
-        elif start_index != -1 and re.search(END_MARKER_REGEX, line):
-            end_index = i
-            break
-            
-    if start_index == -1 or end_index == -1:
-        print("Error: Markers not found in README.md")
-        return
-
-    # 2. 获取该区块内现有的 URL (去重)
-    existing_urls = get_existing_urls(lines[start_index:end_index])
-    print(f"Existing links count in target section: {len(existing_urls)}")
+    # 1. 去重范围：README 与全部章节文件
+    existing_urls = get_existing_urls(readme_lib.read_all_text().splitlines())
+    print(f"Existing links count: {len(existing_urls)}")
 
     # 3. 处理 RSS 数据
     rss_data = fetch_rss_entries()
@@ -127,17 +105,11 @@ def update_readme():
 
     print(f"Action: Adding {len(entries_to_add)} new entries...")
 
-    # 4. 插入位置
-    insert_pos = end_index 
-    while insert_pos > start_index and lines[insert_pos-1].strip() == "":
-        insert_pos -= 1
-
-    for entry in reversed(entries_to_add):
-        lines.insert(insert_pos, entry)
-    
-    with open(README_PATH, 'w', encoding='utf-8') as f:
-        f.write("\n".join(lines))
-    print("UPDATE SUCCESSFUL: README.md has been modified.")
+    # 4. 追加到章节末尾并同步索引
+    readme_lib.append_entries(lines, entries_to_add)
+    readme_lib.write_section(SECTION_KEY, lines)
+    total = readme_lib.update_index()
+    print(f"UPDATE SUCCESSFUL: {readme_lib.SECTIONS[SECTION_KEY]['file']} modified, index.json now has {total} entries.")
 
     # 生成 commit message 并写入临时文件
     n = len(new_titles)

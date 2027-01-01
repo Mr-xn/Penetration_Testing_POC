@@ -4,13 +4,14 @@ import json
 import datetime
 import requests
 
+import readme_lib
+
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 GITHUB_API = "https://api.github.com"
 LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "")
 LLM_MODEL = os.environ.get("LLM_MODEL", "")
 LLM_API_KEY = os.environ.get("LLM_API_KEY", "")
 
-README_PATH = "README.md"
 COMMIT_MSG_FILE = ".commit_titles.txt"
 LOOKBACK_DAYS = 3
 CURRENT_YEAR = datetime.datetime.now(datetime.timezone.utc).year
@@ -27,13 +28,8 @@ HIGH_KEYWORD_RE = re.compile(r'rce|远程代码|命令执行|代码执行|sql|�
 PLATFORMS = {"windows": "Windows", "linux": "Linux", "macos": "macOS", "mac": "macOS"}
 BOT_COAUTHOR = "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
 
-# 漏洞类型 -> README 章节（起止标记与 README.md 中的 <span id="headN"> 对应）
-VULN_TYPE_SECTIONS = {
-    "iot": (r'id="head3">IOT Device', r'id="head4">'),
-    "web": (r'id="head4">Web APP', r'id="head5">'),
-    "privesc": (r'id="head5">', r'id="head6">'),
-    "pc": (r'id="head6">', r'id="head7">'),
-}
+# 漏洞类型 -> 章节文件（见 readme_lib.SECTIONS）
+VULN_TYPE_SECTIONS = {"iot": "iot", "web": "web", "privesc": "privesc", "pc": "pc"}
 
 CVE_RE = re.compile(r'^CVE-\d{4}-\d{4,}$')
 URL_LINK_RE = re.compile(r'\]\((http[s]?://.*?)\)')
@@ -152,21 +148,10 @@ def parse_cve_ids(raw):
     return ids
 
 
-def find_cve_line(lines, cve, vuln_type):
-    start_pattern, end_pattern = VULN_TYPE_SECTIONS[vuln_type]
-    start = end = -1
-    for i, line in enumerate(lines):
-        if start == -1:
-            if re.search(start_pattern, line):
-                start = i
-        elif re.search(end_pattern, line):
-            end = i
-            break
-    if start == -1 or end == -1:
-        return -1
+def find_cve_line(lines, cve):
     pattern = re.compile(rf'^- \[(?:【[^】]*】)?{re.escape(cve)}(?=[\]:\-\s/])')
-    for i in range(start, end):
-        if pattern.search(lines[i]):
+    for i, line in enumerate(lines):
+        if pattern.search(line):
             return i
     return -1
 
@@ -323,34 +308,8 @@ def validate_results(results, candidate_urls):
     return accepted
 
 
-def insert_into_section(lines, start_pattern, end_pattern, entries):
-    start_index = -1
-    end_index = -1
-    for i, line in enumerate(lines):
-        if start_index == -1 and re.search(start_pattern, line):
-            start_index = i
-        elif start_index != -1 and re.search(end_pattern, line):
-            end_index = i
-            break
-    if start_index == -1 or end_index == -1:
-        print(f"Error: section markers not found ({start_pattern})")
-        return False
-
-    insert_pos = end_index
-    while insert_pos > start_index and lines[insert_pos - 1].strip() == "":
-        insert_pos -= 1
-    for entry in reversed(entries):
-        lines.insert(insert_pos, entry)
-    return True
-
-
 def update_readme():
-    if not os.path.exists(README_PATH):
-        print(f"Error: {README_PATH} not found.")
-        return
-
-    with open(README_PATH, "r", encoding="utf-8") as f:
-        content = f.read()
+    content = readme_lib.read_all_text()
     existing_urls = get_existing_urls(content)
 
     seen = load_seen()
@@ -385,7 +344,14 @@ def update_readme():
                 f.write(f"chore: 记录 {len(new_seen)} 个已审核仓库 [skip ci]\n\nCo-authored-by: {BOT_COAUTHOR}\n")
         return
 
-    lines = content.splitlines()
+    section_lines = {}
+
+    def lines_of(vuln_type):
+        key = VULN_TYPE_SECTIONS[vuln_type]
+        if key not in section_lines:
+            section_lines[key] = readme_lib.read_lines(key)
+        return section_lines[key]
+
     groups = {}
     for entry in accepted:
         primary = entry["cves"][0]
@@ -395,7 +361,8 @@ def update_readme():
 
     new_by_type = {}
     for cve, group in groups.items():
-        idx = find_cve_line(lines, cve, group["vuln_type"])
+        lines = lines_of(group["vuln_type"])
+        idx = find_cve_line(lines, cve)
         if idx != -1:
             n = len(re.findall(rf'\[[^\]]*{re.escape(cve)}(?=[\]:\-\s/])', lines[idx]))
             links = []
@@ -408,18 +375,18 @@ def update_readme():
             new_by_type.setdefault(group["vuln_type"], []).append("- " + " | ".join(links))
 
     for vuln_type, entries in new_by_type.items():
-        start_pattern, end_pattern = VULN_TYPE_SECTIONS[vuln_type]
-        if not insert_into_section(lines, start_pattern, end_pattern, entries):
-            return
+        readme_lib.append_entries(lines_of(vuln_type), entries)
 
-    with open(README_PATH, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+    for key, lines in section_lines.items():
+        readme_lib.write_section(key, lines)
+    total = readme_lib.update_index()
+    print(f"index.json updated: {total} entries.")
 
     cves = sorted({c for a in accepted for c in a["cves"]})
     commit_msg = f"docs: 自动追加 {len(accepted)} 个 CVE PoC ({', '.join(cves)[:120]}) [skip ci]"
     with open(COMMIT_MSG_FILE, "w", encoding="utf-8") as f:
         f.write(commit_msg + f"\n\nCo-authored-by: {BOT_COAUTHOR}\n")
-    print(f"README updated. Commit message: {commit_msg}")
+    print(f"Sections updated. Commit message: {commit_msg}")
 
 
 if __name__ == "__main__":
