@@ -21,7 +21,7 @@ ARCHIVE_DIR = "archive"
 ARCHIVE_MARKER = "> 历史归档："
 HEADER_LINES = 3  # 标题、空行、返回首页提示
 
-SITE_URL = "https://mr-xn.github.io/Penetration_Testing_POC/"
+SITE_URL = "https://pages.mrxn.net/Penetration_Testing_POC/"
 SUMMARY_START = "<!-- AUTO:START -->"
 SUMMARY_END = "<!-- AUTO:END -->"
 SUMMARY_LATEST = 50
