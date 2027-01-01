@@ -7,7 +7,7 @@ import json
 import os
 import re
 import sys
-from urllib.parse import unquote
+from urllib.parse import quote, unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX_PATH = os.path.join(ROOT, "index.json")
@@ -20,6 +20,15 @@ ROLL_TARGET_BYTES = 200_000
 ARCHIVE_DIR = "archive"
 ARCHIVE_MARKER = "> 历史归档："
 HEADER_LINES = 3  # 标题、空行、返回首页提示
+
+SITE_URL = "https://mr-xn.github.io/Penetration_Testing_POC/"
+SUMMARY_START = "<!-- AUTO:START -->"
+SUMMARY_END = "<!-- AUTO:END -->"
+SUMMARY_LATEST = 50
+MAX_README_BYTES = 200_000
+KEYWORDS = ["RCE", "远程代码执行", "命令执行", "SQL注入", "反序列化", "文件上传", "文件读取",
+            "未授权", "认证绕过", "提权", "XSS", "SSRF", "XXE", "内存马", "代码审计",
+            "内网", "免杀", "Webshell", "Cobalt", "Windows", "Linux", "Android"]
 
 SECTIONS = {
     "iot": {"file": "IOT.md", "title": "IOT Device&Mobile Phone"},
@@ -215,6 +224,45 @@ def _dump(index):
     return head_json[:-2] + ',\n  "entries": [\n' + body + "\n  ]\n}\n"
 
 
+def _summary_block(index, latest):
+    out = [SUMMARY_START, "",
+           f"> 以下内容由 `scripts/readme_lib.py` 自动生成，请勿手动修改。共收录 {index['total']} 条资料，"
+           f"全量搜索请访问 [在线检索站点]({SITE_URL})。", ""]
+    for number, (key, info) in enumerate(SECTIONS.items(), 3):
+        entries = [e for e in index["entries"] if e["section"] == key]
+        current = [e for e in entries if e["file"] == info["file"]]
+        titles = " ".join(e["title"].lower() for e in entries)
+        hits = [(word, titles.count(word.lower())) for word in KEYWORDS]
+        keywords = "、".join(f"{w}({n})" for w, n in sorted(hits, key=lambda x: -x[1])[:10] if n)
+        out += [f'## <span id="head{number}"> {info["title"]}</span>', "",
+                f"共 {len(entries)} 条，[查看全部](./{info['file']})。" + (f"常见主题：{keywords}" if keywords else ""), ""]
+        for e in reversed(current[-latest:]):
+            url = e["url"] if e["type"] == "external" else quote(e["url"], safe="./#-_~")
+            out.append(f"- [{e['title']}]({url})")
+        out.append("")
+    out.append(SUMMARY_END)
+    return "\n".join(out)
+
+
+def update_readme_summary(index):
+    """在 README 的标记之间写入各章节摘要；超出体积预算时减少每节条数。"""
+    path = os.path.join(ROOT, "README.md")
+    with open(path, "r", encoding="utf-8") as f:
+        text = f.read()
+    start, end = text.find(SUMMARY_START), text.find(SUMMARY_END)
+    if start == -1 or end < start:
+        sys.exit("Error: summary markers not found in README.md")
+    head, tail = text[:start], text[end + len(SUMMARY_END):]
+    for latest in range(SUMMARY_LATEST, -1, -10):
+        result = head + _summary_block(index, latest) + tail
+        if len(result.encode("utf-8")) <= MAX_README_BYTES:
+            break
+    else:
+        sys.exit("Error: README.md exceeds the size budget")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(result)
+
+
 def update_index():
     """根据当前全部章节文件重新生成 index.json，返回条目总数。"""
     index = build_index()
@@ -222,6 +270,7 @@ def update_index():
     json.loads(text)
     with open(INDEX_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
+    update_readme_summary(index)
     return index["total"]
 
 

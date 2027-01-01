@@ -1,0 +1,58 @@
+name: Deploy search site
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'index.json'
+      - 'scripts/build_site.py'
+      - 'scripts/readme_lib.py'
+      - '.github/workflows/pages.yml'
+  # 用 GITHUB_TOKEN 推送的提交不会触发 push 事件，需跟随内容工作流运行
+  workflow_run:
+    workflows:
+      - 'Update README with RSS'
+      - 'Update README with CVE PoCs'
+      - 'Sync index.json'
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout scripts and index only
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          sparse-checkout: scripts
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build site
+        run: python scripts/build_site.py _site
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
