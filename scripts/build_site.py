@@ -1,4 +1,4 @@
-"""根据 index.json 生成 GitHub Pages 静态站点（分页 HTML、站内搜索、sitemap）。
+"""根据 index.json 生成 GitHub Pages 静态站点（全量首页与页内搜索、分页 HTML、sitemap）。
 
 条目标题和链接来自自动抓取的第三方内容，写入 HTML 前一律转义。
 """
@@ -21,22 +21,24 @@ input{width:100%;box-sizing:border-box;padding:10px;font-size:16px}
 li{margin:4px 0;overflow-wrap:anywhere}nav a{margin-right:12px;display:inline-block}
 small{color:#666}"""
 
-# 结果用 textContent 写入，避免标题中的内容被当作 HTML 执行
-SEARCH_JS = """const q=document.getElementById('q'),out=document.getElementById('results'),
-info=document.getElementById('info');let data;
-async function search(){
+# 直接过滤首页已渲染的条目
+SEARCH_JS = """const q=document.getElementById('q'),info=document.getElementById('info');
+const groups=[...document.querySelectorAll('section')].map(el=>({el,items:[...el.querySelectorAll('li')].map(
+  li=>({li,text:(li.textContent+' '+li.firstChild.getAttribute('href')).toLowerCase()}))}));
+function search(){
   const words=q.value.toLowerCase().split(/\\s+/).filter(Boolean);
-  history.replaceState(null,'',words.length?'?q='+encodeURIComponent(q.value):location.pathname);
-  if(!words.length){out.replaceChildren();info.textContent='';return}
-  data=data||fetch('search.json').then(r=>r.json());
-  const hits=(await data).filter(e=>words.every(w=>(e[0]+' '+e[1]).toLowerCase().includes(w)));
-  info.textContent='匹配 '+hits.length+' 条'+(hits.length>500?'，仅显示前 500 条':'');
-  out.replaceChildren(...hits.slice(0,500).map(e=>{
-    const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('small');
-    a.href=e[1];a.textContent=e[0];s.textContent=' — '+e[2];li.append(a,s);return li}));
+  history.replaceState(null,'',words.length?'?q='+encodeURIComponent(q.value):location.pathname+location.hash);
+  let total=0;
+  for(const g of groups){
+    let hits=0;
+    for(const i of g.items){i.li.hidden=!words.every(w=>i.text.includes(w));if(!i.li.hidden)hits++}
+    g.el.hidden=!hits;total+=hits;
+  }
+  info.textContent=words.length?'匹配 '+total+' 条':'';
 }
-q.addEventListener('input',search);
-q.value=new URLSearchParams(location.search).get('q')||'';search();"""
+let timer;
+q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,200)});
+q.value=new URLSearchParams(location.search).get('q')||'';if(q.value)search();"""
 
 
 def entry_url(entry):
@@ -67,40 +69,42 @@ def build(out_dir):
             f.write(text)
 
     urls = [readme_lib.SITE_URL]
-    nav, search = [], []
+    nav, sections, browse = [], [], []
     for key, info in readme_lib.SECTIONS.items():
         # 新条目排在前面
         entries = [e for e in index["entries"] if e["section"] == key][::-1]
         pages = max(1, -(-len(entries) // PAGE_SIZE))
-        nav.append(f'<a href="s/{key}-1.html">{html.escape(info["title"])} ({len(entries)})</a>')
+        items = [f'<li><a href="{html.escape(entry_url(e))}">{html.escape(e["title"])}</a></li>'
+                 for e in entries]
+        heading = f'{html.escape(info["title"])} ({len(entries)})'
+        nav.append(f'<a href="#{key}">{heading}</a>')
+        sections.append(f'<section id="{key}"><h2>{heading}</h2>\n<ul>\n' + "\n".join(items) + '\n</ul></section>')
+        browse.append(f'<a href="s/{key}-1.html">{html.escape(info["title"])}</a>')
         for number in range(1, pages + 1):
             name = f"s/{key}-{number}.html"
-            chunk = entries[(number - 1) * PAGE_SIZE:number * PAGE_SIZE]
-            items = "\n".join(f'<li><a href="{html.escape(entry_url(e))}">{html.escape(e["title"])}</a></li>'
-                              for e in chunk)
+            chunk = "\n".join(items[(number - 1) * PAGE_SIZE:number * PAGE_SIZE])
             pager = " ".join(f'<a href="{key}-{n}.html">{n}</a>' if n != number else f"<b>{n}</b>"
                              for n in range(1, pages + 1))
             title = f'{info["title"]} 第 {number}/{pages} 页 - {SITE_NAME}'
             body = (f'<p><a href="../">返回首页与搜索</a></p><h1>{html.escape(info["title"])}</h1>'
-                    f'<p>{pager}</p>\n<ul>\n{items}\n</ul>\n<p>{pager}</p>')
+                    f'<p>{pager}</p>\n<ul>\n{chunk}\n</ul>\n<p>{pager}</p>')
             write(name, page(title, readme_lib.SITE_URL + name, body, "../"))
             urls.append(readme_lib.SITE_URL + name)
-        search += [[e["title"], entry_url(e), info["title"]] for e in entries]
 
     body = (f'<h1>{SITE_NAME}</h1><p>{DESCRIPTION}，共 {index["total"]} 条。</p>'
             f'<input id="q" type="search" placeholder="搜索标题、CVE 编号或链接" aria-label="搜索">'
-            f'<p id="info"></p><ul id="results"></ul><h2>分类浏览</h2><nav>{"".join(nav)}</nav>'
+            f'<p id="info"></p><nav>{"".join(nav)}</nav>\n' + "\n".join(sections) +
+            f'\n<p>分页浏览：</p><nav>{"".join(browse)}</nav>'
             f'<p><a href="https://github.com/Mr-xn/Penetration_Testing_POC">GitHub 仓库</a></p>'
             f'<script src="search.js"></script>')
     write("index.html", page(f"{SITE_NAME} - {DESCRIPTION}", readme_lib.SITE_URL, body))
     write("style.css", STYLE)
     write("search.js", SEARCH_JS)
-    write("search.json", json.dumps(search, ensure_ascii=False, separators=(",", ":")))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"<url><loc>{html.escape(u)}</loc></url>\n" for u in urls)
           + "</urlset>\n")
-    print(f"Site built: {len(urls)} pages, {len(search)} entries -> {out_dir}")
+    print(f"Site built: {len(urls)} pages, {index['total']} entries -> {out_dir}")
 
 
 if __name__ == "__main__":
