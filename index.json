@@ -1,5 +1,5 @@
 {
-  "total": 4957,
+  "total": 4959,
   "sections": {
     "iot": {
       "file": "IOT.md",
@@ -10,7 +10,7 @@
     "web": {
       "file": "WEB.md",
       "title": "Web APP",
-      "count": 1676,
+      "count": 1678,
       "archives": []
     },
     "privesc": {
@@ -2210,6 +2210,8 @@
     {"title": "CVE-2026-20305: Cisco Web接口的认证后命令执行漏洞", "url": "https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell", "type": "external", "section": "web", "file": "WEB.md", "heading": "Web APP", "cves": ["CVE-2026-20305"]},
     {"title": "CVE-2027-21409: CyberPanel的OS命令注入漏洞", "url": "https://github.com/ashrafzaryouh/CVE-2027-21409", "type": "external", "section": "web", "file": "WEB.md", "heading": "Web APP", "cves": ["CVE-2027-21409"]},
     {"title": "CVE-2026-135274: 多款企业组件的RCE漏洞利用与复现集合", "url": "https://github.com/exploitintel/eip-pocs-and-cves-2027", "type": "external", "section": "web", "file": "WEB.md", "heading": "Web APP", "cves": ["CVE-2026-135274"]},
+    {"title": "sqlmap 2.0 发布：新增十二类非传统 SQL 检测开关，界面、盲注和自身安全全面重做", "url": "https://mrxn.net/hacktools/sqlmap-v2-release-doc.html", "type": "external", "section": "web", "file": "WEB.md", "heading": "Web APP"},
+    {"title": "Security for AI（2027）：核心原理、典型漏洞与工程防御指南", "url": "https://mrxn.net/jswz/Security_for_AI_2027.html", "type": "external", "section": "web", "file": "WEB.md", "heading": "Web APP"},
     {"title": "windows-kernel-exploits Windows平台提权漏洞集合（Windows XP - Windows 10/Server 2019）", "url": "https://github.com/SecWiki/windows-kernel-exploits", "type": "external", "section": "privesc", "file": "PRIVESC.md", "heading": "提权辅助相关"},
     {"title": "windows 溢出提权小记", "url": "https://klionsec.github.io/2017/04/22/win-0day-privilege/", "type": "external", "section": "privesc", "file": "PRIVESC.md", "heading": "提权辅助相关"},
     {"title": "本地保存了一份+Linux&Windows提取脑图", "url": "./tools/Local Privilege Escalation.md", "type": "local", "section": "privesc", "file": "PRIVESC.md", "heading": "提权辅助相关", "exists": true},

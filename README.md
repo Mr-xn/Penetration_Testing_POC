@@ -20,7 +20,7 @@
 
 <!-- AUTO:START -->
 
-> 以下内容由 `scripts/readme_lib.py` 自动生成，请勿手动修改。共收录 4957 条资料，全量搜索请访问 [在线检索站点](https://pages.mrxn.net/Penetration_Testing_POC/)。
+> 以下内容由 `scripts/readme_lib.py` 自动生成，请勿手动修改。共收录 4959 条资料，全量搜索请访问 [在线检索站点](https://pages.mrxn.net/Penetration_Testing_POC/)。
 
 ## <span id="head3"> IOT Device&Mobile Phone</span>
 
@@ -79,8 +79,10 @@
 
 ## <span id="head4"> Web APP</span>
 
-共 1676 条，[查看全部](./WEB.md)。常见主题：SQL注入(313)、远程代码执行(224)、未授权(204)、RCE(188)、认证绕过(90)、命令执行(84)、文件上传(80)、文件读取(79)、反序列化(60)、XXE(26)
+共 1678 条，[查看全部](./WEB.md)。常见主题：SQL注入(313)、远程代码执行(224)、未授权(204)、RCE(188)、认证绕过(90)、命令执行(84)、文件上传(80)、文件读取(79)、反序列化(60)、XXE(26)
 
+- [Security for AI（2027）：核心原理、典型漏洞与工程防御指南](https://mrxn.net/jswz/Security_for_AI_2027.html)
+- [sqlmap 2.0 发布：新增十二类非传统 SQL 检测开关，界面、盲注和自身安全全面重做](https://mrxn.net/hacktools/sqlmap-v2-release-doc.html)
 - [CVE-2026-135274: 多款企业组件的RCE漏洞利用与复现集合](https://github.com/exploitintel/eip-pocs-and-cves-2027)
 - [CVE-2027-21409: CyberPanel的OS命令注入漏洞](https://github.com/ashrafzaryouh/CVE-2027-21409)
 - [CVE-2026-20305: Cisco Web接口的认证后命令执行漏洞](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell)
@@ -129,8 +131,6 @@
 - [CVE-2026-105478: Veeam恢复编排器的任意代码执行漏洞](https://github.com/suce0155/CVE-2026-105478)
 - [CVE-2026-160639: Skyhook Radar的kubeconfig远程代码执行漏洞](https://github.com/googlesky/CVE-2026-160639)
 - [CVE-2026-145678: PgBouncer的跨用户SQL执行与认证绕过漏洞](https://github.com/Dannners/CVE-2026-145683_POC)
-- [CVE-2026-160567: OpenCOOP MCP端点未授权工具派发漏洞](https://github.com/googlesky/CVE-2026-160567)
-- [CVE-2026-160577: Lektor子slug路径遍历任意文件写入RCE漏洞](https://github.com/zapstiko/CVE-2026-160577)
 
 ## <span id="head5"> 提权辅助相关</span>
 

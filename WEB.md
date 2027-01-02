@@ -1368,3 +1368,5 @@
 - [CVE-2026-20305: Cisco Web接口的认证后命令执行漏洞](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell)
 - [CVE-2027-21409: CyberPanel的OS命令注入漏洞](https://github.com/ashrafzaryouh/CVE-2027-21409)
 - [CVE-2026-135274: 多款企业组件的RCE漏洞利用与复现集合](https://github.com/exploitintel/eip-pocs-and-cves-2027)
+- [sqlmap 2.0 发布：新增十二类非传统 SQL 检测开关，界面、盲注和自身安全全面重做](https://mrxn.net/hacktools/sqlmap-v2-release-doc.html)
+- [Security for AI（2027）：核心原理、典型漏洞与工程防御指南](https://mrxn.net/jswz/Security_for_AI_2027.html)
